@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="School Sahayak AI Rajasthan - राजस्थान के स्कूल कर्मचारियों के लिए आवेदन, नोटिस, पाठ योजना, प्रश्न-पत्र और रिपोर्ट बनाने के मुफ्त डिजिटल टूल।">
+<meta name="theme-color" content="#173b68">
+<title>School Sahayak AI – Rajasthan</title>
+<style>
+:root{--navy:#173b68;--blue:#2463a6;--gold:#f3b544;--bg:#f3f6fb;--ink:#172235;--muted:#64748b;--white:#fff;--line:#dce4ef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.55}
+header{background:linear-gradient(135deg,#173b68,#2463a6);color:white;padding:22px 16px 28px}
+.wrap{max-width:1050px;margin:auto} .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:800;font-size:21px;letter-spacing:.1px}.tag{font-size:13px;opacity:.9}
+.lang{border:1px solid #ffffff80;background:#ffffff18;color:white;border-radius:10px;padding:8px 11px;font-weight:700}
+.hero{padding:26px 0 5px}.hero h1{font-size:clamp(25px,5vw,38px);line-height:1.2;margin:0 0 10px}.hero p{margin:0;max-width:720px;color:#e5eef9}
+main{padding:18px 14px 48px}.notice{background:#fff8e7;border:1px solid #f1d79b;padding:12px 14px;border-radius:12px;font-size:13px;margin-bottom:18px}
+.section-title{font-size:21px;margin:22px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}
+.tile{background:white;border:1px solid var(--line);border-radius:14px;padding:15px 13px;text-align:left;cursor:pointer;box-shadow:0 2px 8px #18365b0a;color:var(--ink);font:inherit}
+.tile b{display:block;font-size:15px;margin:5px 0}.tile span{font-size:12px;color:var(--muted)}.tile .emoji{font-size:24px}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-top:17px;box-shadow:0 3px 14px #173b680a}
+.panel h2{font-size:20px;margin:0 0 12px}.field{margin:11px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 15px;font-weight:700;font-size:14px;cursor:pointer;margin:5px 5px 5px 0}
+.btn.secondary{background:#e8eef7;color:var(--navy)}.btn.gold{background:#e9a526;color:#172235}
+.output{white-space:pre-wrap;background:#f7f9fc;border:1px dashed #9aabc0;border-radius:10px;padding:13px;min-height:80px;margin-top:12px;font-size:14px}
+.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}
+.links a{display:inline-block;margin:6px 8px 6px 0;color:var(--blue);font-weight:700}
+footer{background:#102b4d;color:#dce8f7;padding:22px 15px;font-size:13px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stat{background:#f4f7fb;border-radius:10px;padding:12px}.stat b{display:block;font-size:20px;color:var(--navy)}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}main{padding-top:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><div><div class="brand">📘 School Sahayak AI</div><div class="tag">Rajasthan • School Staff Support Portal</div></div><button class="lang" id="langBtn" onclick="toggleLang()">हिंदी / English</button></div>
+ <div class="hero"><h1>स्कूल के काम अब होंगे आसान</h1><p>राजस्थान के शिक्षक, प्रधानाचार्य, लिपिक और अन्य स्कूल कर्मचारियों के लिए उपयोगी डिजिटल टूल्स।</p></div>
+</div></header>
+<main class="wrap">
+ <div class="notice"><b>महत्वपूर्ण सूचना:</b> यह एक स्वतंत्र सहायता प्लेटफॉर्म है, सरकारी वेबसाइट नहीं। किसी भी आदेश/नियम पर कार्रवाई से पहले संबंधित विभाग के आधिकारिक आदेश की पुष्टि करें। यहाँ अभी कोई लॉगिन, सरकारी डेटा या पासवर्ड नहीं माँगा जाता।</div>
+ <h2 class="section-title">उपयोगी टूल्स</h2>
+ <div class="grid">
+  <button class="tile" onclick="showTool('letter')"><div class="emoji">📝</div><b>आवेदन पत्र</b><span>छुट्टी व अन्य आवेदन</span></button>
+  <button class="tile" onclick="showTool('notice')"><div class="emoji">📢</div><b>आदेश / नोटिस</b><span>स्कूल सूचना तैयार करें</span></button>
+  <button class="tile" onclick="showTool('lesson')"><div class="emoji">📚</div><b>पाठ योजना</b><span>Lesson Plan Maker</span></button>
+  <button class="tile" onclick="showTool('paper')"><div class="emoji">📄</div><b>प्रश्न-पत्र</b><span>प्रश्न व उत्तर कुंजी</span></button>
+  <button class="tile" onclick="showTool('report')"><div class="emoji">📋</div><b>स्कूल रिपोर्ट</b><span>रिपोर्ट का प्रारूप</span></button>
+  <button class="tile" onclick="showTool('minutes')"><div class="emoji">🤝</div><b>बैठक कार्यवाही</b><span>Minutes of Meeting</span></button>
+ </div>
+ <section id="toolPanel" class="panel hidden">
+  <h2 id="toolTitle">टूल</h2>
+  <div id="toolFields"></div>
+  <button class="btn" onclick="makeOutput()">तैयार करें</button>
+  <button class="btn secondary" onclick="clearOutput()">साफ करें</button>
+  <div id="result" class="output hidden"></div>
+  <button id="copyBtn" class="btn secondary hidden" onclick="copyOutput()">कॉपी करें</button>
+  <button id="printBtn" class="btn secondary hidden" onclick="printOutput()">प्रिंट / PDF</button>
+ </section>
+ <h2 class="section-title">राजस्थान शिक्षा के आधिकारिक पोर्टल</h2>
+ <div class="panel links">
+  <a href="https://rajshaladarpan.rajasthan.gov.in/" target="_blank" rel="noopener">शाला दर्पण ↗</a>
+  <a href="https://udiseplus.gov.in/" target="_blank" rel="noopener">UDISE+ ↗</a>
+  <a href="https://diksha.gov.in/" target="_blank" rel="noopener">DIKSHA ↗</a>
+  <p class="small">लिंक संबंधित आधिकारिक वेबसाइटों पर ले जाते हैं। पोर्टल की उपलब्धता और नियम विभाग के नियंत्रण में हैं।</p>
+ </div>
+ <h2 class="section-title">Admin Dashboard – निजी उपयोग</h2>
+ <div class="panel">
+  <p class="small">यह केवल डैशबोर्ड का शुरुआती नमूना है। अभी वास्तविक विज़िटर या उपयोग के आँकड़े इससे नहीं मिलते। वास्तविक आँकड़ों के लिए बाद में Analytics जोड़ा जाएगा।</p>
+  <div class="stats"><div class="stat"><b>—</b><span class="small">विज़िटर</span></div><div class="stat"><b>—</b><span class="small">टूल उपयोग</span></div><div class="stat"><b>—</b><span class="small">AI प्रश्न</span></div><div class="stat"><b>—</b><span class="small">त्रुटियाँ</span></div></div>
+ </div>
+ <p class="small" style="margin-top:18px">संस्करण 1.0 • शुरुआती मुफ्त संस्करण • कृपया विद्यार्थियों की निजी जानकारी यहाँ दर्ज न करें।</p>
+</main>
+<footer>School Sahayak AI – Rajasthan<br>यह स्वतंत्र शैक्षिक सहायता वेबसाइट है; किसी सरकारी विभाग से संबद्ध या अनुमोदित होने का दावा नहीं करती।</footer>
+<script>
+let current='letter';
+const defs={
+letter:{title:'आवेदन पत्र निर्माता',fields:[['name','आवेदक का नाम'],['designation','पद / विषय'],['school','विद्यालय का नाम'],['to','किस अधिकारी को'],['reason','आवेदन का कारण'],['dates','अवधि / दिनांक']]},
+notice:{title:'विद्यालय आदेश / नोटिस',fields:[['school','विद्यालय का नाम'],['number','आदेश क्रमांक (यदि हो)'],['date','दिनांक'],['subject','विषय'],['details','आदेश / सूचना का विवरण'],['sign','हस्ताक्षरकर्ता का नाम व पद']]},
+lesson:{title:'पाठ योजना निर्माता',fields:[['class','कक्षा'],['subject','विषय'],['topic','पाठ / टॉपिक'],['duration','समय अवधि'],['objectives','सीखने के उद्देश्य'],['activities','शिक्षण गतिविधियाँ']]},
+paper:{title:'प्रश्न-पत्र प्रारूप',fields:[['school','विद्यालय का नाम'],['class','कक्षा'],['subject','विषय'],['topic','पाठ्यक्रम / अध्याय'],['marks','पूर्णांक'],['count','प्रश्नों की संख्या']]},
+report:{title:'विद्यालय रिपोर्ट निर्माता',fields:[['school','विद्यालय का नाम'],['date','रिपोर्ट दिनांक'],['type','रिपोर्ट का प्रकार'],['work','किए गए कार्य / निरीक्षण बिंदु'],['issues','समस्याएँ / कमियाँ'],['action','सुझाए गए कदम']]},
+minutes:{title:'बैठक कार्यवाही निर्माता',fields:[['school','विद्यालय का नाम'],['date','बैठक दिनांक'],['place','बैठक स्थान'],['attendees','उपस्थित सदस्य'],['agenda','बैठक के विषय'],['decisions','निर्णय / कार्यवाही']]}
+};
+function showTool(id){current=id;let d=defs[id];document.getElementById('toolTitle').textContent=d.title;document.getElementById('toolFields').innerHTML=d.fields.map(([n,l])=>`<div class="field"><label for="${n}">${l}</label><textarea id="${n}" placeholder="${l} लिखें"></textarea></div>`).join('');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden');document.getElementById('toolPanel').classList.remove('hidden');document.getElementById('toolPanel').scrollIntoView({behavior:'smooth'});}
+function val(n){return (document.getElementById(n)?.value||'').trim()}
+function makeOutput(){let d=defs[current],v=n=>val(n);let s='';
+if(current==='letter')s=`सेवा में,\n${v('to')||'संबंधित अधिकारी'},\n\nविषय: ${v('reason')||'आवेदन पत्र'}\n\nमहोदय/महोदया,\nसविनय निवेदन है कि मैं ${v('name')}, पद ${v('designation')}, विद्यालय ${v('school')} में कार्यरत हूँ। ${v('reason')}। अतः निवेदन है कि कृपया ${v('dates')} के संबंध में नियमानुसार आवश्यक स्वीकृति प्रदान करने की कृपा करें।\n\nधन्यवाद।\nदिनांक: ${v('dates')}\nभवदीय,\n${v('name')}\n${v('designation')}`;
+if(current==='notice')s=`विद्यालय: ${v('school')}\nआदेश क्रमांक: ${v('number')}    दिनांक: ${v('date')}\n\nसूचना / आदेश\nविषय: ${v('subject')}\n\n${v('details')}\n\nहस्ताक्षर: ${v('sign')}`;
+if(current==='lesson')s=`पाठ योजना\nकक्षा: ${v('class')} | विषय: ${v('subject')}\nपाठ: ${v('topic')} | समय: ${v('duration')}\n\nसीखने के उद्देश्य:\n${v('objectives')}\n\nशिक्षण-अधिगम गतिविधियाँ:\n${v('activities')}\n\nपूर्व ज्ञान जाँच: विद्यार्थियों से विषय पर छोटे प्रश्न पूछें।\nमूल्यांकन: मौखिक प्रश्न / अभ्यास कार्य।\nगृहकार्य: पाठ से संबंधित अभ्यास दें।`;
+if(current==='paper')s=`विद्यालय: ${v('school')}\nकक्षा: ${v('class')} | विषय: ${v('subject')}\nपाठ्यक्रम: ${v('topic')}\nसमय: ______ | पूर्णांक: ${v('marks')}\n\nप्रश्न-पत्र\nनिर्देश: सभी प्रश्न ध्यानपूर्वक पढ़ें।\n1. __________________________________\n2. __________________________________\n3. __________________________________\n4. __________________________________\n5. __________________________________\n\nकुल प्रश्नों की प्रस्तावित संख्या: ${v('count')}\nनोट: प्रश्न और उत्तर कुंजी शिक्षक द्वारा पाठ्यक्रम के अनुसार भरें।`;
+if(current==='report')s=`विद्यालय रिपोर्ट\nविद्यालय: ${v('school')}\nदिनांक: ${v('date')}\nरिपोर्ट का प्रकार: ${v('type')}\n\nकार्य / निरीक्षण बिंदु:\n${v('work')}\n\nसमस्याएँ / कमियाँ:\n${v('issues')}\n\nसुझाए गए कदम:\n${v('action')}\n\nरिपोर्ट तैयारकर्ता: __________________`;
+if(current==='minutes')s=`बैठक कार्यवाही\nविद्यालय: ${v('school')}\nदिनांक: ${v('date')} | स्थान: ${v('place')}\n\nउपस्थित सदस्य:\n${v('attendees')}\n\nबैठक के विषय:\n${v('agenda')}\n\nलिए गए निर्णय / कार्यवाही:\n${v('decisions')}\n\nअध्यक्ष के हस्ताक्षर: __________`;
+document.getElementById('result').textContent=s;document.getElementById('result').classList.remove('hidden');document.getElementById('copyBtn').classList.remove('hidden');document.getElementById('printBtn').classList.remove('hidden');}
+function clearOutput(){document.getElementById('toolFields').querySelectorAll('textarea').forEach(x=>x.value='');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden')}
+function copyOutput(){navigator.clipboard.writeText(document.getElementById('result').textContent).then(()=>alert('कॉपी हो गया'))}
+function printOutput(){let t=document.getElementById('result').textContent;let w=window.open('','_blank');w.document.write('<pre style="white-space:pre-wrap;font:16px Arial;padding:24px">'+t.replace(/</g,'&lt;')+'</pre>');w.document.close();w.print()}
+function toggleLang(){alert('English interface अगली अपडेट में जोड़ा जाएगा। अभी मुख्य टूल हिंदी में उपलब्ध हैं।')}
+</script>
+</body>
+</html>
