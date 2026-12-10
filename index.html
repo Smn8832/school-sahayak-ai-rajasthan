@@ -92,7 +92,8 @@ footer{background:#102b4d;color:#dce8f7;padding:22px 15px;font-size:13px;text-al
 </main>
 <footer>School Sahayak AI – Rajasthan<br>यह स्वतंत्र शैक्षिक सहायता वेबसाइट है; किसी सरकारी विभाग से संबद्ध या अनुमोदित होने का दावा नहीं करती।</footer>
 <script>
-let current='letter';
+const WORKER_URL = "https://calm-hat-bf75school-sahayak-ai-api.rdhand123.workers.dev";
+  let current='letter';
 const defs={
 letter:{title:'आवेदन पत्र निर्माता',fields:[['name','आवेदक का नाम'],['designation','पद / विषय'],['school','विद्यालय का नाम'],['to','किस अधिकारी को'],['reason','आवेदन का कारण'],['dates','अवधि / दिनांक']]},
 notice:{title:'विद्यालय आदेश / नोटिस',fields:[['school','विद्यालय का नाम'],['number','आदेश क्रमांक (यदि हो)'],['date','दिनांक'],['subject','विषय'],['details','आदेश / सूचना का विवरण'],['sign','हस्ताक्षरकर्ता का नाम व पद']]},
@@ -103,14 +104,78 @@ minutes:{title:'बैठक कार्यवाही निर्मात�
 };
 function showTool(id){current=id;let d=defs[id];document.getElementById('toolTitle').textContent=d.title;document.getElementById('toolFields').innerHTML=d.fields.map(([n,l])=>`<div class="field"><label for="${n}">${l}</label><textarea id="${n}" placeholder="${l} लिखें"></textarea></div>`).join('');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden');document.getElementById('toolPanel').classList.remove('hidden');document.getElementById('toolPanel').scrollIntoView({behavior:'smooth'});}
 function val(n){return (document.getElementById(n)?.value||'').trim()}
-function makeOutput(){let d=defs[current],v=n=>val(n);let s='';
-if(current==='letter')s=`सेवा में,\n${v('to')||'संबंधित अधिकारी'},\n\nविषय: ${v('reason')||'आवेदन पत्र'}\n\nमहोदय/महोदया,\nसविनय निवेदन है कि मैं ${v('name')}, पद ${v('designation')}, विद्यालय ${v('school')} में कार्यरत हूँ। ${v('reason')}। अतः निवेदन है कि कृपया ${v('dates')} के संबंध में नियमानुसार आवश्यक स्वीकृति प्रदान करने की कृपा करें।\n\nधन्यवाद।\nदिनांक: ${v('dates')}\nभवदीय,\n${v('name')}\n${v('designation')}`;
-if(current==='notice')s=`विद्यालय: ${v('school')}\nआदेश क्रमांक: ${v('number')}    दिनांक: ${v('date')}\n\nसूचना / आदेश\nविषय: ${v('subject')}\n\n${v('details')}\n\nहस्ताक्षर: ${v('sign')}`;
-if(current==='lesson')s=`पाठ योजना\nकक्षा: ${v('class')} | विषय: ${v('subject')}\nपाठ: ${v('topic')} | समय: ${v('duration')}\n\nसीखने के उद्देश्य:\n${v('objectives')}\n\nशिक्षण-अधिगम गतिविधियाँ:\n${v('activities')}\n\nपूर्व ज्ञान जाँच: विद्यार्थियों से विषय पर छोटे प्रश्न पूछें।\nमूल्यांकन: मौखिक प्रश्न / अभ्यास कार्य।\nगृहकार्य: पाठ से संबंधित अभ्यास दें।`;
-if(current==='paper')s=`विद्यालय: ${v('school')}\nकक्षा: ${v('class')} | विषय: ${v('subject')}\nपाठ्यक्रम: ${v('topic')}\nसमय: ______ | पूर्णांक: ${v('marks')}\n\nप्रश्न-पत्र\nनिर्देश: सभी प्रश्न ध्यानपूर्वक पढ़ें।\n1. __________________________________\n2. __________________________________\n3. __________________________________\n4. __________________________________\n5. __________________________________\n\nकुल प्रश्नों की प्रस्तावित संख्या: ${v('count')}\nनोट: प्रश्न और उत्तर कुंजी शिक्षक द्वारा पाठ्यक्रम के अनुसार भरें।`;
-if(current==='report')s=`विद्यालय रिपोर्ट\nविद्यालय: ${v('school')}\nदिनांक: ${v('date')}\nरिपोर्ट का प्रकार: ${v('type')}\n\nकार्य / निरीक्षण बिंदु:\n${v('work')}\n\nसमस्याएँ / कमियाँ:\n${v('issues')}\n\nसुझाए गए कदम:\n${v('action')}\n\nरिपोर्ट तैयारकर्ता: __________________`;
-if(current==='minutes')s=`बैठक कार्यवाही\nविद्यालय: ${v('school')}\nदिनांक: ${v('date')} | स्थान: ${v('place')}\n\nउपस्थित सदस्य:\n${v('attendees')}\n\nबैठक के विषय:\n${v('agenda')}\n\nलिए गए निर्णय / कार्यवाही:\n${v('decisions')}\n\nअध्यक्ष के हस्ताक्षर: __________`;
-document.getElementById('result').textContent=s;document.getElementById('result').classList.remove('hidden');document.getElementById('copyBtn').classList.remove('hidden');document.getElementById('printBtn').classList.remove('hidden');}
+
+async function makeOutput() {
+  const d = defs[current];
+  const fields = d.fields.map(([name, label]) => ({
+    label,
+    value: val(name)
+  }));
+
+  const prompt = `
+आप School Sahayak AI Rajasthan के दस्तावेज़ सहायक हैं।
+
+दस्तावेज़ का प्रकार: ${d.title}
+
+उपयोगकर्ता द्वारा दी गई जानकारी:
+${fields.map(f => `${f.label}: ${f.value || "जानकारी उपलब्ध नहीं"}`).join("\n")}
+
+निर्देश:
+1. उपयोगी और व्यवस्थित हिंदी दस्तावेज़ तैयार करें।
+2. कोई तथ्य या सरकारी नियम स्वयं न गढ़ें।
+3. अनुपलब्ध जानकारी के लिए खाली स्थान रखें।
+4. दस्तावेज़ सीधे उपयोग करने योग्य हो।
+5. प्रश्न-पत्र में पूर्णांक और प्रश्नों के अंकों का योग मिलाएँ।
+6. केवल मांगा गया दस्तावेज़ तैयार करें।
+`;
+
+  const result = document.getElementById("result");
+  const copyBtn = document.getElementById("copyBtn");
+  const printBtn = document.getElementById("printBtn");
+  const generateBtn = document.querySelector(
+    '#toolPanel button[onclick="makeOutput()"]'
+  );
+
+  result.textContent = "कृपया प्रतीक्षा करें... Gemini AI दस्तावेज़ तैयार कर रहा है।";
+  result.classList.remove("hidden");
+  copyBtn.classList.add("hidden");
+  printBtn.classList.add("hidden");
+  generateBtn.disabled = true;
+  generateBtn.textContent = "AI काम कर रहा है...";
+
+  try {
+    const response = await fetch(WORKER_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ prompt })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "AI सेवा में समस्या आई।");
+    }
+
+    if (!data.text) {
+      throw new Error("AI से उत्तर प्राप्त नहीं हुआ।");
+    }
+
+    result.textContent = data.text;
+    copyBtn.classList.remove("hidden");
+    printBtn.classList.remove("hidden");
+
+  } catch (error) {
+    result.textContent =
+      "त्रुटि: " + error.message +
+      "\nकृपया इंटरनेट और Cloudflare Worker की सेटिंग जाँचें।";
+  } finally {
+    generateBtn.disabled = false;
+    generateBtn.textContent = "तैयार करें";
+  }
+}
+
 function clearOutput(){document.getElementById('toolFields').querySelectorAll('textarea').forEach(x=>x.value='');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden')}
 function copyOutput(){navigator.clipboard.writeText(document.getElementById('result').textContent).then(()=>alert('कॉपी हो गया'))}
 function printOutput(){let t=document.getElementById('result').textContent;let w=window.open('','_blank');w.document.write('<pre style="white-space:pre-wrap;font:16px Arial;padding:24px">'+t.replace(/</g,'&lt;')+'</pre>');w.document.close();w.print()}
