@@ -2,184 +2,316 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="description" content="School Sahayak AI Rajasthan - राजस्थान के शिक्षकों, प्रधानाचार्यों और स्कूल कर्मचारियों के लिए आवेदन पत्र, नोटिस, पाठ योजना, प्रश्न पत्र और स्कूल रिपोर्ट बनाने के उपयोगी ऑनलाइन टूल्स।">
-<meta name="theme-color" content="#173b68">
-<title>School Sahayak AI Rajasthan | शिक्षक उपयोगी ऑनलाइन टूल्स</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1746a2">
+<title>School Sahayak AI Rajasthan | शिक्षक सहायता पोर्टल</title>
+<meta name="description" content="राजस्थान के शिक्षकों के लिए AI आधारित पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, रिपोर्ट और स्कूल उपयोगी टूल।">
+<meta name="keywords" content="School Sahayak AI Rajasthan, शिक्षक सहायता, राजस्थान शिक्षक, प्रश्नपत्र, पाठ योजना">
+<link rel="canonical" href="https://smn8832.github.io/school-sahayak-ai-rajasthan/">
+
 <style>
-:root{--navy:#173b68;--blue:#2463a6;--gold:#f3b544;--bg:#f3f6fb;--ink:#172235;--muted:#64748b;--white:#fff;--line:#dce4ef}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.55}
-header{background:linear-gradient(135deg,#173b68,#2463a6);color:white;padding:22px 16px 28px}
-.wrap{max-width:1050px;margin:auto} .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-weight:800;font-size:21px;letter-spacing:.1px}.tag{font-size:13px;opacity:.9}
-.lang{border:1px solid #ffffff80;background:#ffffff18;color:white;border-radius:10px;padding:8px 11px;font-weight:700}
-.hero{padding:26px 0 5px}.hero h1{font-size:clamp(25px,5vw,38px);line-height:1.2;margin:0 0 10px}.hero p{margin:0;max-width:720px;color:#e5eef9}
-main{padding:18px 14px 48px}.notice{background:#fff8e7;border:1px solid #f1d79b;padding:12px 14px;border-radius:12px;font-size:13px;margin-bottom:18px}
-.section-title{font-size:21px;margin:22px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}
-.tile{background:white;border:1px solid var(--line);border-radius:14px;padding:15px 13px;text-align:left;cursor:pointer;box-shadow:0 2px 8px #18365b0a;color:var(--ink);font:inherit}
-.tile b{display:block;font-size:15px;margin:5px 0}.tile span{font-size:12px;color:var(--muted)}.tile .emoji{font-size:24px}
-.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-top:17px;box-shadow:0 3px 14px #173b680a}
-.panel h2{font-size:20px;margin:0 0 12px}.field{margin:11px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 15px;font-weight:700;font-size:14px;cursor:pointer;margin:5px 5px 5px 0}
-.btn.secondary{background:#e8eef7;color:var(--navy)}.btn.gold{background:#e9a526;color:#172235}
-.output{white-space:pre-wrap;background:#f7f9fc;border:1px dashed #9aabc0;border-radius:10px;padding:13px;min-height:80px;margin-top:12px;font-size:14px}
-.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}
-.links a{display:inline-block;margin:6px 8px 6px 0;color:var(--blue);font-weight:700}
-footer{background:#102b4d;color:#dce8f7;padding:22px 15px;font-size:13px;text-align:center}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stat{background:#f4f7fb;border-radius:10px;padding:12px}.stat b{display:block;font-size:20px;color:var(--navy)}
-@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}main{padding-top:25px}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f3f6fc;color:#18243b}
+header{background:linear-gradient(120deg,#123b8b,#2878df);color:white;padding:25px 16px;text-align:center}
+header h1{font-size:27px;margin:5px}
+header p{margin:8px 0;font-size:14px}
+.top{background:#fff;padding:12px;text-align:center;font-size:13px;color:#1746a2}
+.container{max-width:1050px;margin:auto;padding:15px}
+.welcome{background:white;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 3px 15px #0000000b}
+.welcome h2{margin:0 0 8px;color:#1746a2}
+.search{width:100%;padding:14px;border:1px solid #ccd5e5;border-radius:10px;font-size:16px;margin:12px 0}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.tool{background:white;border:1px solid #e3e9f3;border-radius:13px;padding:15px 10px;text-align:center;cursor:pointer;transition:.2s}
+.tool:hover,.tool.active{border:2px solid #2878df;background:#eef5ff;transform:translateY(-2px)}
+.tool .emoji{font-size:27px}
+.tool h3{font-size:14px;margin:8px 0 3px}
+.tool p{font-size:11px;color:#69758a;margin:0}
+.panel{background:white;border-radius:16px;padding:18px;margin-top:20px;box-shadow:0 3px 15px #0000000b}
+.panel h2{color:#1746a2;margin-top:0}
+label{display:block;font-weight:bold;margin:13px 0 7px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5e5;border-radius:9px;font-size:15px;font-family:inherit}
+textarea{min-height:115px;resize:vertical}
+button{border:0;border-radius:9px;padding:12px 17px;font-size:15px;cursor:pointer;font-weight:bold}
+.primary{background:#1763ce;color:white;width:100%;margin-top:15px}
+.secondary{background:#e9f1ff;color:#1746a2;margin:5px 5px 5px 0}
+button:disabled{opacity:.6;cursor:not-allowed}
+#result{white-space:pre-wrap;line-height:1.8;background:#f6f8fc;border:1px solid #e0e7f2;padding:15px;border-radius:10px;min-height:80px;margin-top:12px;overflow-wrap:anywhere}
+.status{font-size:13px;color:#64748b;margin-top:10px}
+footer{text-align:center;padding:25px;color:#667085;font-size:13px}
+.hidden{display:none}
+@media(max-width:480px){header h1{font-size:22px}.container{padding:10px}.tools{grid-template-columns:repeat(2,1fr)}}
 </style>
+</head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-P8RWM7E0TE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-P8RWM7E0TE');
-</script>
-
-
-<!-- Open Graph SEO -->
-<meta property="og:title" content="School Sahayak AI Rajasthan">
-<meta property="og:description" content="राजस्थान के शिक्षकों के लिए उपयोगी ऑनलाइन टूल्स।">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://smn8832.github.io/school-sahayak-ai-rajasthan/">
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="School Sahayak AI Rajasthan">
-<meta name="twitter:description" content="राजस्थान के शिक्षकों के लिए उपयोगी ऑनलाइन टूल्स।">
- </head>
 <body>
-<header><div class="wrap">
- <div class="top"><div><div class="brand">📘 School Sahayak AI</div><div class="tag">Rajasthan • School Staff Support Portal</div></div><button class="lang" id="langBtn" onclick="toggleLang()">हिंदी / English</button></div>
- <div class="hero"><h1>स्कूल के काम अब होंगे आसान</h1><p>राजस्थान के शिक्षक, प्रधानाचार्य, लिपिक और अन्य स्कूल कर्मचारियों के लिए उपयोगी डिजिटल टूल्स।</p></div>
-</div></header>
-<main class="wrap">
- <div class="notice"><b>महत्वपूर्ण सूचना:</b> यह एक स्वतंत्र सहायता प्लेटफॉर्म है, सरकारी वेबसाइट नहीं। किसी भी आदेश/नियम पर कार्रवाई से पहले संबंधित विभाग के आधिकारिक आदेश की पुष्टि करें। यहाँ अभी कोई लॉगिन, सरकारी डेटा या पासवर्ड नहीं माँगा जाता।</div>
- <h2 class="section-title">उपयोगी टूल्स</h2>
- <div class="grid">
-  <button class="tile" onclick="showTool('letter')"><div class="emoji">📝</div><b>आवेदन पत्र</b><span>छुट्टी व अन्य आवेदन</span></button>
-  <button class="tile" onclick="showTool('notice')"><div class="emoji">📢</div><b>आदेश / नोटिस</b><span>स्कूल सूचना तैयार करें</span></button>
-  <button class="tile" onclick="showTool('lesson')"><div class="emoji">📚</div><b>पाठ योजना</b><span>Lesson Plan Maker</span></button>
-  <button class="tile" onclick="showTool('paper')"><div class="emoji">📄</div><b>प्रश्न-पत्र</b><span>प्रश्न व उत्तर कुंजी</span></button>
-  <button class="tile" onclick="showTool('report')"><div class="emoji">📋</div><b>स्कूल रिपोर्ट</b><span>रिपोर्ट का प्रारूप</span></button>
-  <button class="tile" onclick="showTool('minutes')"><div class="emoji">🤝</div><b>बैठक कार्यवाही</b><span>Minutes of Meeting</span></button>
- </div>
- <section id="toolPanel" class="panel hidden">
-  <h2 id="toolTitle">टूल</h2>
-  <div id="toolFields"></div>
-  <button class="btn" onclick="makeOutput()">तैयार करें</button>
-  <button class="btn secondary" onclick="clearOutput()">साफ करें</button>
-  <div id="result" class="output hidden"></div>
-  <button id="copyBtn" class="btn secondary hidden" onclick="copyOutput()">कॉपी करें</button>
-  <button id="printBtn" class="btn secondary hidden" onclick="printOutput()">प्रिंट / PDF</button>
- </section>
- <h2 class="section-title">राजस्थान शिक्षा के आधिकारिक पोर्टल</h2>
- <div class="panel links">
-  <a href="https://rajshaladarpan.rajasthan.gov.in/" target="_blank" rel="noopener">शाला दर्पण ↗</a>
-  <a href="https://udiseplus.gov.in/" target="_blank" rel="noopener">UDISE+ ↗</a>
-  <a href="https://diksha.gov.in/" target="_blank" rel="noopener">DIKSHA ↗</a>
-  <p class="small">लिंक संबंधित आधिकारिक वेबसाइटों पर ले जाते हैं। पोर्टल की उपलब्धता और नियम विभाग के नियंत्रण में हैं।</p>
- </div>
- <h2 class="section-title">Admin Dashboard – निजी उपयोग</h2>
- <div class="panel">
-  <p class="small">यह केवल डैशबोर्ड का शुरुआती नमूना है। अभी वास्तविक विज़िटर या उपयोग के आँकड़े इससे नहीं मिलते। वास्तविक आँकड़ों के लिए बाद में Analytics जोड़ा जाएगा।</p>
-  <div class="stats"><div class="stat"><b>—</b><span class="small">विज़िटर</span></div><div class="stat"><b>—</b><span class="small">टूल उपयोग</span></div><div class="stat"><b>—</b><span class="small">AI प्रश्न</span></div><div class="stat"><b>—</b><span class="small">त्रुटियाँ</span></div></div>
- </div>
- <p class="small" style="margin-top:18px">संस्करण 1.0 • शुरुआती मुफ्त संस्करण • कृपया विद्यार्थियों की निजी जानकारी यहाँ दर्ज न करें।</p>
+
+<header>
+<h1>🎓 School Sahayak AI Rajasthan</h1>
+<p>राजस्थान के शिक्षकों के लिए स्मार्ट डिजिटल सहायक</p>
+<p>शिक्षा • तकनीक • सरल समाधान</p>
+</header>
+
+<div class="top">राजस्थान के शिक्षक साथियों का डिजिटल सहायता पोर्टल</div>
+
+<main class="container">
+
+<section class="welcome">
+<h2>🙏 आपका स्वागत है!</h2>
+<p>अपनी आवश्यकता के अनुसार नीचे दिए गए 15 टूल में से चुनें और AI की मदद से सामग्री तैयार करें।</p>
+<input class="search" id="search" placeholder="🔍 अपना टूल खोजें..." oninput="searchTools()">
+</section>
+
+<h2>📚 हमारे 15 उपयोगी टूल</h2>
+
+<div class="tools" id="tools">
+
+<div class="tool active" onclick="chooseTool('letter',this)">
+<div class="emoji">📝</div><h3>01. पत्र लेखन</h3><p>आवेदन एवं आधिकारिक पत्र</p>
+</div>
+
+<div class="tool" onclick="chooseTool('notice',this)">
+<div class="emoji">📢</div><h3>02. नोटिस निर्माण</h3><p>विद्यालय सूचना एवं आदेश</p>
+</div>
+
+<div class="tool" onclick="chooseTool('lesson',this)">
+<div class="emoji">📖</div><h3>03. पाठ योजना</h3><p>दैनिक एवं साप्ताहिक योजना</p>
+</div>
+
+<div class="tool" onclick="chooseTool('paper',this)">
+<div class="emoji">📄</div><h3>04. प्रश्नपत्र</h3><p>विषयवार प्रश्नपत्र</p>
+</div>
+
+<div class="tool" onclick="chooseTool('answer',this)">
+<div class="emoji">✅</div><h3>05. उत्तर कुंजी</h3><p>प्रश्नों के उत्तर</p>
+</div>
+
+<div class="tool" onclick="chooseTool('worksheet',this)">
+<div class="emoji">✍️</div><h3>06. वर्कशीट</h3><p>अभ्यास कार्य एवं गृहकार्य</p>
+</div>
+
+<div class="tool" onclick="chooseTool('report',this)">
+<div class="emoji">📊</div><h3>07. विद्यालय रिपोर्ट</h3><p>प्रगति एवं गतिविधि रिपोर्ट</p>
+</div>
+
+<div class="tool" onclick="chooseTool('minutes',this)">
+<div class="emoji">📋</div><h3>08. बैठक कार्यवाही</h3><p>मीटिंग मिनट्स</p>
+</div>
+
+<div class="tool" onclick="chooseTool('register',this)">
+<div class="emoji">📚</div><h3>09. रजिस्टर प्रारूप</h3><p>विद्यालय रिकॉर्ड</p>
+</div>
+
+<div class="tool" onclick="chooseTool('application',this)">
+<div class="emoji">📨</div><h3>10. सेवा आवेदन</h3><p>शिक्षक सेवा संबंधी आवेदन</p>
+</div>
+
+<div class="tool" onclick="chooseTool('updates',this)">
+<div class="emoji">📰</div><h3>11. शिक्षा जानकारी</h3><p>शिक्षा संबंधी जानकारी</p>
+</div>
+
+<div class="tool" onclick="chooseTool('syllabus',this)">
+<div class="emoji">📘</div><h3>12. पाठ्यक्रम सहायता</h3><p>सिलेबस एवं विषय योजना</p>
+</div>
+
+<div class="tool" onclick="chooseTool('calculator',this)">
+<div class="emoji">🧮</div><h3>13. शिक्षा कैलकुलेटर</h3><p>अंक एवं प्रतिशत</p>
+</div>
+
+<div class="tool" onclick="chooseTool('timetable',this)">
+<div class="emoji">🗓️</div><h3>14. समय सारणी</h3><p>कक्षा एवं शिक्षक टाइमटेबल</p>
+</div>
+
+<div class="tool" onclick="chooseTool('activities',this)">
+<div class="emoji">🎨</div><h3>15. छात्र गतिविधियाँ</h3><p>खेल एवं रचनात्मक कार्य</p>
+</div>
+
+</div>
+
+<section class="panel" id="work">
+<h2 id="toolTitle">📝 पत्र लेखन AI</h2>
+<p id="toolDescription">अपनी आवश्यकता लिखें और AI से पत्र तैयार करवाएँ।</p>
+
+<label for="className">कक्षा (यदि लागू हो)</label>
+<input id="className" placeholder="जैसे: कक्षा 5">
+
+<label for="subject">विषय / टॉपिक</label>
+<input id="subject" placeholder="जैसे: हिंदी, गणित, अवकाश आवेदन">
+
+<label for="details">अपनी आवश्यकता विस्तार से लिखें</label>
+<textarea id="details" placeholder="यहाँ अपनी जानकारी लिखें..."></textarea>
+
+<button class="primary" id="generateBtn" onclick="makeOutput()">✨ AI से तैयार करें</button>
+<div class="status" id="status">AI सुविधा का उपयोग करने के लिए जानकारी भरें।</div>
+
+<h3>📄 आपका तैयार परिणाम</h3>
+<div id="result">आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।</div>
+
+<button class="secondary" onclick="copyOutput()">📋 कॉपी करें</button>
+<button class="secondary" onclick="window.print()">🖨️ प्रिंट / PDF</button>
+<button class="secondary" onclick="clearOutput()">🗑️ साफ करें</button>
+</section>
+
+<section class="welcome">
+<h3>💡 उपयोगी सूचना</h3>
+<p>AI द्वारा तैयार सामग्री को उपयोग करने से पहले जाँच लें। सरकारी आदेश, नियम, तिथियाँ और आधिकारिक जानकारी संबंधित सरकारी स्रोत से सत्यापित करें।</p>
+</section>
+
 </main>
-<footer>School Sahayak AI – Rajasthan<br>यह स्वतंत्र शैक्षिक सहायता वेबसाइट है; किसी सरकारी विभाग से संबद्ध या अनुमोदित होने का दावा नहीं करती।</footer>
+
+<footer>
+<p>© 2026 School Sahayak AI Rajasthan</p>
+<p>शिक्षकों की सहायता के लिए एक डिजिटल प्रयास</p>
+</footer>
+
 <script>
 const WORKER_URL = "https://calm-hat-bf75school-sahayak-ai-api.rdhand123.workers.dev";
-  let current='letter';
-const defs={
-letter:{title:'आवेदन पत्र निर्माता',fields:[['name','आवेदक का नाम'],['designation','पद / विषय'],['school','विद्यालय का नाम'],['to','किस अधिकारी को'],['reason','आवेदन का कारण'],['dates','अवधि / दिनांक']]},
-notice:{title:'विद्यालय आदेश / नोटिस',fields:[['school','विद्यालय का नाम'],['number','आदेश क्रमांक (यदि हो)'],['date','दिनांक'],['subject','विषय'],['details','आदेश / सूचना का विवरण'],['sign','हस्ताक्षरकर्ता का नाम व पद']]},
-lesson:{title:'पाठ योजना निर्माता',fields:[['class','कक्षा'],['subject','विषय'],['topic','पाठ / टॉपिक'],['duration','समय अवधि'],['objectives','सीखने के उद्देश्य'],['activities','शिक्षण गतिविधियाँ']]},
-paper:{title:'प्रश्न-पत्र प्रारूप',fields:[['school','विद्यालय का नाम'],['class','कक्षा'],['subject','विषय'],['topic','पाठ्यक्रम / अध्याय'],['marks','पूर्णांक'],['count','प्रश्नों की संख्या']]},
-report:{title:'विद्यालय रिपोर्ट निर्माता',fields:[['school','विद्यालय का नाम'],['date','रिपोर्ट दिनांक'],['type','रिपोर्ट का प्रकार'],['work','किए गए कार्य / निरीक्षण बिंदु'],['issues','समस्याएँ / कमियाँ'],['action','सुझाए गए कदम']]},
-minutes:{title:'बैठक कार्यवाही निर्माता',fields:[['school','विद्यालय का नाम'],['date','बैठक दिनांक'],['place','बैठक स्थान'],['attendees','उपस्थित सदस्य'],['agenda','बैठक के विषय'],['decisions','निर्णय / कार्यवाही']]}
+
+let current = "letter";
+
+const toolInfo = {
+letter:["पत्र लेखन AI","आवेदन, आधिकारिक पत्र और अन्य पत्र तैयार करें।"],
+notice:["नोटिस निर्माण AI","विद्यालय के लिए सूचना एवं नोटिस तैयार करें।"],
+lesson:["पाठ योजना AI","कक्षा और विषय के अनुसार पाठ योजना बनाएँ।"],
+paper:["प्रश्नपत्र निर्माण AI","अंक और कठिनाई स्तर के अनुसार प्रश्नपत्र बनाएँ।"],
+answer:["उत्तर कुंजी AI","प्रश्नों की उत्तर कुंजी तैयार करें।"],
+worksheet:["वर्कशीट AI","अभ्यास प्रश्न और गृहकार्य तैयार करें।"],
+report:["विद्यालय रिपोर्ट AI","विद्यालय की गतिविधि एवं प्रगति रिपोर्ट बनाएँ।"],
+minutes:["बैठक कार्यवाही AI","बैठक की कार्यवाही और निर्णय लिखें।"],
+register:["रजिस्टर प्रारूप AI","विद्यालय के लिए उपयोगी रजिस्टर प्रारूप बनाएँ।"],
+application:["सेवा आवेदन AI","शिक्षक सेवा संबंधी आवेदन का प्रारूप बनाएँ।"],
+updates:["शिक्षा जानकारी AI","शिक्षा संबंधी विषयों की जानकारी समझाएँ।"],
+syllabus:["पाठ्यक्रम सहायता AI","विषयवार पाठ्यक्रम और अध्ययन योजना बनाएँ।"],
+calculator:["शिक्षा कैलकुलेटर AI","अंक, प्रतिशत और गणना में सहायता करें।"],
+timetable:["समय सारणी AI","कक्षा और शिक्षकों की समय सारणी बनाएँ।"],
+activities:["छात्र गतिविधियाँ AI","छात्रों के लिए रोचक गतिविधियाँ सुझाएँ।"]
 };
-function showTool(id){current=id;let d=defs[id];document.getElementById('toolTitle').textContent=d.title;document.getElementById('toolFields').innerHTML=d.fields.map(([n,l])=>`<div class="field"><label for="${n}">${l}</label><textarea id="${n}" placeholder="${l} लिखें"></textarea></div>`).join('');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden');document.getElementById('toolPanel').classList.remove('hidden');document.getElementById('toolPanel').scrollIntoView({behavior:'smooth'});}
-function val(n){return (document.getElementById(n)?.value||'').trim()}
 
-async function makeOutput() {
-  const d = defs[current];
-  const fields = d.fields.map(([name, label]) => ({
-    label,
-    value: val(name)
-  }));
+function chooseTool(name, element) {
+current = name;
 
-  const prompt = `
-आप School Sahayak AI Rajasthan के दस्तावेज़ सहायक हैं।
+document.querySelectorAll(".tool").forEach(t => t.classList.remove("active"));
+element.classList.add("active");
 
-दस्तावेज़ का प्रकार: ${d.title}
+document.getElementById("toolTitle").textContent = "✨ " + toolInfo[name][0];
+document.getElementById("toolDescription").textContent = toolInfo[name][1];
+document.getElementById("result").textContent = "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।";
+document.getElementById("status").textContent = "अपनी जानकारी भरें और AI से तैयार करें।";
 
-उपयोगकर्ता द्वारा दी गई जानकारी:
-${fields.map(f => `${f.label}: ${f.value || "जानकारी उपलब्ध नहीं"}`).join("\n")}
-
-निर्देश:
-1. उपयोगी और व्यवस्थित हिंदी दस्तावेज़ तैयार करें।
-2. कोई तथ्य या सरकारी नियम स्वयं न गढ़ें।
-3. अनुपलब्ध जानकारी के लिए खाली स्थान रखें।
-4. दस्तावेज़ सीधे उपयोग करने योग्य हो।
-5. प्रश्न-पत्र में पूर्णांक और प्रश्नों के अंकों का योग मिलाएँ।
-6. केवल मांगा गया दस्तावेज़ तैयार करें।
-`;
-
-  const result = document.getElementById("result");
-  const copyBtn = document.getElementById("copyBtn");
-  const printBtn = document.getElementById("printBtn");
-  const generateBtn = document.querySelector(
-    '#toolPanel button[onclick="makeOutput()"]'
-  );
-
-  result.textContent = "कृपया प्रतीक्षा करें... Gemini AI दस्तावेज़ तैयार कर रहा है।";
-  result.classList.remove("hidden");
-  copyBtn.classList.add("hidden");
-  printBtn.classList.add("hidden");
-  generateBtn.disabled = true;
-  generateBtn.textContent = "AI काम कर रहा है...";
-
-  try {
-    const response = await fetch(WORKER_URL, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({ prompt })
-    });
-
-    const data = await response.json();
-
-    if (!response.ok) {
-      throw new Error(data.error || "AI सेवा में समस्या आई।");
-    }
-
-    if (!data.text) {
-      throw new Error("AI से उत्तर प्राप्त नहीं हुआ।");
-    }
-
-    result.textContent = data.text;
-    copyBtn.classList.remove("hidden");
-    printBtn.classList.remove("hidden");
-
-  } catch (error) {
-    result.textContent =
-      "त्रुटि: " + error.message +
-      "\nकृपया इंटरनेट और Cloudflare Worker की सेटिंग जाँचें।";
-  } finally {
-    generateBtn.disabled = false;
-    generateBtn.textContent = "तैयार करें";
-  }
+document.getElementById("work").scrollIntoView({behavior:"smooth"});
 }
 
-function clearOutput(){document.getElementById('toolFields').querySelectorAll('textarea').forEach(x=>x.value='');document.getElementById('result').classList.add('hidden');document.getElementById('copyBtn').classList.add('hidden');document.getElementById('printBtn').classList.add('hidden')}
-function copyOutput(){navigator.clipboard.writeText(document.getElementById('result').textContent).then(()=>alert('कॉपी हो गया'))}
-function printOutput(){let t=document.getElementById('result').textContent;let w=window.open('','_blank');w.document.write('<pre style="white-space:pre-wrap;font:16px Arial;padding:24px">'+t.replace(/</g,'&lt;')+'</pre>');w.document.close();w.print()}
-function toggleLang(){alert('English interface अगली अपडेट में जोड़ा जाएगा। अभी मुख्य टूल हिंदी में उपलब्ध हैं।')}
+function searchTools() {
+let value = document.getElementById("search").value.toLowerCase();
+
+document.querySelectorAll(".tool").forEach(tool => {
+tool.style.display = tool.innerText.toLowerCase().includes(value) ? "" : "none";
+});
+}
+
+async function makeOutput() {
+const details = document.getElementById("details").value.trim();
+const subject = document.getElementById("subject").value.trim();
+const className = document.getElementById("className").value.trim();
+
+if (!details && !subject) {
+alert("कृपया अपनी आवश्यकता या विषय लिखें।");
+return;
+}
+
+const btn = document.getElementById("generateBtn");
+const result = document.getElementById("result");
+const status = document.getElementById("status");
+
+btn.disabled = true;
+btn.textContent = "⏳ कृपया प्रतीक्षा करें...";
+status.textContent = "AI आपका उत्तर तैयार कर रहा है...";
+result.textContent = "कृपया प्रतीक्षा करें...";
+
+const prompt = `
+आप राजस्थान के विद्यालयों के शिक्षकों के लिए एक अनुभवी शैक्षिक सहायक हैं।
+आपका उत्तर सरल, शुद्ध और उपयोगी हिंदी में होना चाहिए।
+
+चुना गया टूल: ${toolInfo[current][0]}
+कक्षा: ${className || "लागू नहीं"}
+विषय: ${subject || "निर्दिष्ट नहीं"}
+उपयोगकर्ता की आवश्यकता: ${details || subject}
+
+निर्देश:
+1. साफ और व्यवस्थित प्रारूप में उत्तर दें।
+2. आवश्यक होने पर शीर्षक और क्रमांक दें।
+3. विद्यालय में उपयोग योग्य भाषा रखें।
+4. सरकारी नियम, आदेश या तिथियाँ मनगढ़ंत न लिखें।
+5. जहाँ जानकारी उपलब्ध नहीं है, वहाँ स्पष्ट बताएं।
+`;
+
+try {
+const response = await fetch(WORKER_URL, {
+method: "POST",
+headers: {"Content-Type": "application/json"},
+body: JSON.stringify({prompt: prompt})
+});
+
+const data = await response.json();
+
+if (!response.ok) {
+throw new Error(data.error || data.message || "सर्वर से उत्तर प्राप्त नहीं हुआ।");
+}
+
+if (!data.text) {
+throw new Error("AI से खाली उत्तर प्राप्त हुआ।");
+}
+
+result.textContent = data.text;
+status.textContent = "✅ आपका उत्तर तैयार है। उपयोग से पहले जाँच लें।";
+
+} catch (error) {
+result.textContent = "क्षमा करें! अभी उत्तर तैयार नहीं हो पाया।\n\nसमस्या: " + error.message + "\n\nकृपया इंटरनेट और AI सेवा की उपलब्धता जाँचकर दोबारा प्रयास करें।";
+status.textContent = "⚠️ AI सेवा से संपर्क नहीं हो पाया।";
+} finally {
+btn.disabled = false;
+btn.textContent = "✨ AI से तैयार करें";
+}
+}
+
+function copyOutput() {
+const text = document.getElementById("result").innerText;
+
+if (!text || text === "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।") {
+alert("पहले AI से उत्तर तैयार करें।");
+return;
+}
+
+if (navigator.clipboard && window.isSecureContext) {
+navigator.clipboard.writeText(text)
+.then(() => alert("उत्तर कॉपी हो गया!"))
+.catch(() => fallbackCopy(text));
+} else {
+fallbackCopy(text);
+}
+}
+
+function fallbackCopy(text) {
+const area = document.createElement("textarea");
+area.value = text;
+document.body.appendChild(area);
+area.select();
+try {
+document.execCommand("copy");
+alert("उत्तर कॉपी हो गया!");
+} catch (e) {
+alert("कॉपी नहीं हो पाया। कृपया टेक्स्ट को दबाकर कॉपी करें।");
+}
+area.remove();
+}
+
+function clearOutput() {
+document.getElementById("className").value = "";
+document.getElementById("subject").value = "";
+document.getElementById("details").value = "";
+document.getElementById("result").textContent = "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।";
+document.getElementById("status").textContent = "अपनी जानकारी भरें और AI से तैयार करें।";
+}
 </script>
+
 </body>
 </html>
