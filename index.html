@@ -2,316 +2,176 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#1746a2">
-<title>School Sahayak AI Rajasthan | शिक्षक सहायता पोर्टल</title>
-<meta name="description" content="राजस्थान के शिक्षकों के लिए AI आधारित पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, रिपोर्ट और स्कूल उपयोगी टूल।">
-<meta name="keywords" content="School Sahayak AI Rajasthan, शिक्षक सहायता, राजस्थान शिक्षक, प्रश्नपत्र, पाठ योजना">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b67">
+<title>School Sahayak AI Rajasthan | शिक्षक डिजिटल सहायक</title>
+<meta name="description" content="राजस्थान के शिक्षकों के लिए AI आधारित पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, वर्कशीट, विद्यालय रिपोर्ट और उपयोगी शैक्षिक टूल।">
+<meta name="keywords" content="राजस्थान शिक्षक, School Sahayak AI Rajasthan, पाठ योजना, प्रश्नपत्र, शिक्षक डायरी, विद्यालय रिपोर्ट, शिक्षक सहायता">
 <link rel="canonical" href="https://smn8832.github.io/school-sahayak-ai-rajasthan/">
-
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f3f6fc;color:#18243b}
-header{background:linear-gradient(120deg,#123b8b,#2878df);color:white;padding:25px 16px;text-align:center}
-header h1{font-size:27px;margin:5px}
-header p{margin:8px 0;font-size:14px}
-.top{background:#fff;padding:12px;text-align:center;font-size:13px;color:#1746a2}
-.container{max-width:1050px;margin:auto;padding:15px}
-.welcome{background:white;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 3px 15px #0000000b}
-.welcome h2{margin:0 0 8px;color:#1746a2}
-.search{width:100%;padding:14px;border:1px solid #ccd5e5;border-radius:10px;font-size:16px;margin:12px 0}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
-.tool{background:white;border:1px solid #e3e9f3;border-radius:13px;padding:15px 10px;text-align:center;cursor:pointer;transition:.2s}
-.tool:hover,.tool.active{border:2px solid #2878df;background:#eef5ff;transform:translateY(-2px)}
-.tool .emoji{font-size:27px}
-.tool h3{font-size:14px;margin:8px 0 3px}
-.tool p{font-size:11px;color:#69758a;margin:0}
-.panel{background:white;border-radius:16px;padding:18px;margin-top:20px;box-shadow:0 3px 15px #0000000b}
-.panel h2{color:#1746a2;margin-top:0}
-label{display:block;font-weight:bold;margin:13px 0 7px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5e5;border-radius:9px;font-size:15px;font-family:inherit}
-textarea{min-height:115px;resize:vertical}
-button{border:0;border-radius:9px;padding:12px 17px;font-size:15px;cursor:pointer;font-weight:bold}
-.primary{background:#1763ce;color:white;width:100%;margin-top:15px}
-.secondary{background:#e9f1ff;color:#1746a2;margin:5px 5px 5px 0}
-button:disabled{opacity:.6;cursor:not-allowed}
-#result{white-space:pre-wrap;line-height:1.8;background:#f6f8fc;border:1px solid #e0e7f2;padding:15px;border-radius:10px;min-height:80px;margin-top:12px;overflow-wrap:anywhere}
-.status{font-size:13px;color:#64748b;margin-top:10px}
-footer{text-align:center;padding:25px;color:#667085;font-size:13px}
-.hidden{display:none}
-@media(max-width:480px){header h1{font-size:22px}.container{padding:10px}.tools{grid-template-columns:repeat(2,1fr)}}
+:root{--navy:#123b67;--blue:#1769aa;--sky:#eaf4ff;--ink:#172b3d;--muted:#63758a;--line:#dce6ef;--paper:#fff;--bg:#f3f7fb;--green:#16845b;--shadow:0 12px 32px rgba(22,55,86,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Devanagari","Mangal",sans-serif;line-height:1.55}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+.hero{background:linear-gradient(125deg,#102f53,#1769aa 65%,#2584b8);color:white;padding:30px 16px 42px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff22;border-radius:50%;right:-90px;top:-130px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}
+.hero-inner,.wrap{max-width:1120px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:52px;height:52px;border-radius:16px;background:#ffffff20;display:grid;place-items:center;font-size:28px;border:1px solid #ffffff35}
+.brand h1{font-size:clamp(21px,4vw,32px);line-height:1.2;margin:0}.brand p{margin:5px 0 0;color:#d8eaff;font-size:14px}.hero-copy{margin:24px 0 0;max-width:700px}.hero-copy h2{font-size:clamp(23px,4vw,34px);line-height:1.25;margin:0 0 9px}.hero-copy p{margin:0;color:#e0efff;max-width:650px}
+.hero-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{font-size:12px;padding:6px 11px;border:1px solid #ffffff45;background:#ffffff12;border-radius:30px}
+.wrap{padding:0 16px 36px}.welcome{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:-22px;position:relative;box-shadow:var(--shadow)}
+.welcome h2{font-size:19px;margin:0 0 5px;color:var(--navy)}.welcome p{margin:0;color:var(--muted);font-size:14px}
+.search-wrap{margin-top:15px;position:relative}.search-wrap span{position:absolute;left:14px;top:11px;font-size:19px}.search{width:100%;padding:13px 14px 13px 44px;border:1px solid var(--line);border-radius:12px;background:#fbfdff;outline:none}.search:focus,input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769aa18;outline:none}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 13px}.section-head h2{margin:0;color:var(--navy);font-size:21px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tool{border:1px solid var(--line);background:white;border-radius:15px;padding:14px;text-align:left;min-height:116px;transition:.18s;box-shadow:0 3px 12px #183b5a06;color:var(--ink)}.tool:hover,.tool.active{border-color:#6aa8dc;box-shadow:0 8px 22px #1769aa16;transform:translateY(-2px)}.tool.active{background:#f0f7ff;outline:1px solid #b8d9f4}
+.tool-top{display:flex;align-items:center;justify-content:space-between}.emoji{font-size:25px}.tool-num{font-size:11px;color:#8092a5;background:#f1f5f9;border-radius:20px;padding:3px 7px}.tool strong{display:block;font-size:14px;margin-top:8px}.tool small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}.panel h2{font-size:20px;color:var(--navy);margin:0}.panel .sub{font-size:13px;color:var(--muted);margin:5px 0 15px}
+label{display:block;font-weight:700;font-size:13px;margin:13px 0 6px}input,textarea,select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fbfdff;color:var(--ink)}textarea{min-height:125px;resize:vertical}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.primary{width:100%;background:var(--blue);color:white;border:0;border-radius:11px;padding:13px 16px;font-weight:700;margin-top:16px}.primary:hover{background:#10578f}.primary:disabled{opacity:.65;cursor:wait}
+.status{font-size:12px;color:var(--muted);margin-top:10px;min-height:20px}.result-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.result-head h3{margin:0;color:var(--navy);font-size:17px}.result{white-space:pre-wrap;overflow-wrap:anywhere;min-height:270px;max-height:620px;overflow:auto;background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:15px;margin-top:12px;font-size:14px;line-height:1.85}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.action{border:1px solid var(--line);background:white;color:var(--navy);border-radius:10px;padding:10px;font-size:13px;font-weight:700}.action:hover{background:var(--sky);border-color:#b6d5ef}.action.primary-action{background:#eaf4ff;border-color:#c8e1f7}
+.note{background:#fff9e9;border:1px solid #f2e2b6;color:#71571c;border-radius:13px;padding:13px 15px;margin-top:18px;font-size:13px}
+.quick-links{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.quick{display:block;text-decoration:none;text-align:center;padding:12px 8px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--navy);font-size:13px;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 12px 34px}.empty{grid-column:1/-1;padding:22px;text-align:center;color:var(--muted);background:white;border:1px dashed var(--line);border-radius:14px}
+@media(max-width:760px){.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace{grid-template-columns:1fr}.result{min-height:210px}.quick-links{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.hero{padding-top:23px}.wrap{padding-left:11px;padding-right:11px}.tool{padding:12px;min-height:112px}.tool strong{font-size:13px}.panel{padding:15px}.fields{grid-template-columns:1fr}}
+@media print{body{background:white}.hero,.welcome,.section-head,.tool-grid,.workspace .panel:first-child,.note,footer,.actions,.status{display:none!important}.wrap{padding:0}.workspace{display:block;margin:0}.panel{border:0;box-shadow:none;padding:0}.result{display:block;border:0;background:white;max-height:none;overflow:visible;padding:0;white-space:pre-wrap}.result-head h3{font-size:18px;color:#000}}
 </style>
 </head>
-
 <body>
-
-<header>
-<h1>🎓 School Sahayak AI Rajasthan</h1>
-<p>राजस्थान के शिक्षकों के लिए स्मार्ट डिजिटल सहायक</p>
-<p>शिक्षा • तकनीक • सरल समाधान</p>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="brand"><div class="logo">🎓</div><div><h1>School Sahayak AI Rajasthan</h1><p>राजस्थान के शिक्षकों का स्मार्ट डिजिटल सहायक</p></div></div>
+  <div class="hero-copy"><h2>विद्यालय के काम, अब एक ही जगह</h2><p>पत्र, पाठ योजना, प्रश्नपत्र, वर्कशीट, रिपोर्ट और शिक्षक उपयोगी सामग्री सरल हिंदी में तैयार करें।</p>
+   <div class="hero-pills"><span class="pill">📱 मोबाइल फ्रेंडली</span><span class="pill">✍️ हिंदी सहायता</span><span class="pill">📄 PDF व Word</span><span class="pill">🔐 बिना लॉगिन</span></div>
+  </div>
+ </div>
 </header>
-
-<div class="top">राजस्थान के शिक्षक साथियों का डिजिटल सहायता पोर्टल</div>
-
-<main class="container">
-
-<section class="welcome">
-<h2>🙏 आपका स्वागत है!</h2>
-<p>अपनी आवश्यकता के अनुसार नीचे दिए गए 15 टूल में से चुनें और AI की मदद से सामग्री तैयार करें।</p>
-<input class="search" id="search" placeholder="🔍 अपना टूल खोजें..." oninput="searchTools()">
-</section>
-
-<h2>📚 हमारे 15 उपयोगी टूल</h2>
-
-<div class="tools" id="tools">
-
-<div class="tool active" onclick="chooseTool('letter',this)">
-<div class="emoji">📝</div><h3>01. पत्र लेखन</h3><p>आवेदन एवं आधिकारिक पत्र</p>
-</div>
-
-<div class="tool" onclick="chooseTool('notice',this)">
-<div class="emoji">📢</div><h3>02. नोटिस निर्माण</h3><p>विद्यालय सूचना एवं आदेश</p>
-</div>
-
-<div class="tool" onclick="chooseTool('lesson',this)">
-<div class="emoji">📖</div><h3>03. पाठ योजना</h3><p>दैनिक एवं साप्ताहिक योजना</p>
-</div>
-
-<div class="tool" onclick="chooseTool('paper',this)">
-<div class="emoji">📄</div><h3>04. प्रश्नपत्र</h3><p>विषयवार प्रश्नपत्र</p>
-</div>
-
-<div class="tool" onclick="chooseTool('answer',this)">
-<div class="emoji">✅</div><h3>05. उत्तर कुंजी</h3><p>प्रश्नों के उत्तर</p>
-</div>
-
-<div class="tool" onclick="chooseTool('worksheet',this)">
-<div class="emoji">✍️</div><h3>06. वर्कशीट</h3><p>अभ्यास कार्य एवं गृहकार्य</p>
-</div>
-
-<div class="tool" onclick="chooseTool('report',this)">
-<div class="emoji">📊</div><h3>07. विद्यालय रिपोर्ट</h3><p>प्रगति एवं गतिविधि रिपोर्ट</p>
-</div>
-
-<div class="tool" onclick="chooseTool('minutes',this)">
-<div class="emoji">📋</div><h3>08. बैठक कार्यवाही</h3><p>मीटिंग मिनट्स</p>
-</div>
-
-<div class="tool" onclick="chooseTool('register',this)">
-<div class="emoji">📚</div><h3>09. रजिस्टर प्रारूप</h3><p>विद्यालय रिकॉर्ड</p>
-</div>
-
-<div class="tool" onclick="chooseTool('application',this)">
-<div class="emoji">📨</div><h3>10. सेवा आवेदन</h3><p>शिक्षक सेवा संबंधी आवेदन</p>
-</div>
-
-<div class="tool" onclick="chooseTool('updates',this)">
-<div class="emoji">📰</div><h3>11. शिक्षा जानकारी</h3><p>शिक्षा संबंधी जानकारी</p>
-</div>
-
-<div class="tool" onclick="chooseTool('syllabus',this)">
-<div class="emoji">📘</div><h3>12. पाठ्यक्रम सहायता</h3><p>सिलेबस एवं विषय योजना</p>
-</div>
-
-<div class="tool" onclick="chooseTool('calculator',this)">
-<div class="emoji">🧮</div><h3>13. शिक्षा कैलकुलेटर</h3><p>अंक एवं प्रतिशत</p>
-</div>
-
-<div class="tool" onclick="chooseTool('timetable',this)">
-<div class="emoji">🗓️</div><h3>14. समय सारणी</h3><p>कक्षा एवं शिक्षक टाइमटेबल</p>
-</div>
-
-<div class="tool" onclick="chooseTool('activities',this)">
-<div class="emoji">🎨</div><h3>15. छात्र गतिविधियाँ</h3><p>खेल एवं रचनात्मक कार्य</p>
-</div>
-
-</div>
-
-<section class="panel" id="work">
-<h2 id="toolTitle">📝 पत्र लेखन AI</h2>
-<p id="toolDescription">अपनी आवश्यकता लिखें और AI से पत्र तैयार करवाएँ।</p>
-
-<label for="className">कक्षा (यदि लागू हो)</label>
-<input id="className" placeholder="जैसे: कक्षा 5">
-
-<label for="subject">विषय / टॉपिक</label>
-<input id="subject" placeholder="जैसे: हिंदी, गणित, अवकाश आवेदन">
-
-<label for="details">अपनी आवश्यकता विस्तार से लिखें</label>
-<textarea id="details" placeholder="यहाँ अपनी जानकारी लिखें..."></textarea>
-
-<button class="primary" id="generateBtn" onclick="makeOutput()">✨ AI से तैयार करें</button>
-<div class="status" id="status">AI सुविधा का उपयोग करने के लिए जानकारी भरें।</div>
-
-<h3>📄 आपका तैयार परिणाम</h3>
-<div id="result">आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।</div>
-
-<button class="secondary" onclick="copyOutput()">📋 कॉपी करें</button>
-<button class="secondary" onclick="window.print()">🖨️ प्रिंट / PDF</button>
-<button class="secondary" onclick="clearOutput()">🗑️ साफ करें</button>
-</section>
-
-<section class="welcome">
-<h3>💡 उपयोगी सूचना</h3>
-<p>AI द्वारा तैयार सामग्री को उपयोग करने से पहले जाँच लें। सरकारी आदेश, नियम, तिथियाँ और आधिकारिक जानकारी संबंधित सरकारी स्रोत से सत्यापित करें।</p>
-</section>
-
+<main class="wrap">
+ <section class="welcome"><h2>🙏 आपका स्वागत है!</h2><p>नीचे दिए गए टूल में से चुनें। अपनी जानकारी भरें और AI से सामग्री तैयार करवाएँ।</p>
+  <div class="search-wrap"><span>🔍</span><input id="search" class="search" type="search" placeholder="अपना टूल खोजें — जैसे पाठ योजना, प्रश्नपत्र..." aria-label="टूल खोजें"></div>
+ </section>
+ <div class="section-head"><div><h2>📚 शिक्षक उपयोगी टूल</h2><p id="toolCount">15 सुविधाएँ उपलब्ध</p></div></div>
+ <section class="tool-grid" id="tools" aria-label="शिक्षक टूल"></section>
+ <section class="workspace" id="workspace">
+  <div class="panel">
+   <h2 id="toolTitle">📝 पत्र लेखन AI</h2><p class="sub" id="toolDescription">विद्यालय एवं शिक्षक उपयोग के लिए पत्र तैयार करें।</p>
+   <div class="fields">
+    <div><label for="className">कक्षा / स्तर</label><input id="className" placeholder="जैसे: कक्षा 5 (वैकल्पिक)"></div>
+    <div><label for="subject">विषय / शीर्षक</label><input id="subject" placeholder="जैसे: हिंदी, अवकाश आवेदन"></div>
+   </div>
+   <label for="details">अपनी आवश्यकता / निर्देश</label>
+   <textarea id="details" placeholder="उदाहरण: प्रधानाध्यापक को दो दिन के आकस्मिक अवकाश हेतु आवेदन तैयार करें..."></textarea>
+   <button class="primary" id="generateBtn">✨ AI से सामग्री तैयार करें</button>
+   <div class="status" id="status" role="status">टूल चुनें, जानकारी भरें और तैयार करें।</div>
+  </div>
+  <div class="panel" id="outputPanel">
+   <div class="result-head"><h3>📄 तैयार सामग्री</h3><span class="tool-num">परिणाम</span></div>
+   <div class="result" id="result" aria-live="polite">आपकी तैयार सामग्री यहाँ दिखाई देगी।</div>
+   <div class="actions">
+    <button class="action" id="copyBtn">📋 कॉपी करें</button>
+    <button class="action primary-action" id="pdfBtn">📥 PDF / प्रिंट</button>
+    <button class="action" id="wordBtn">📝 Word डाउनलोड</button>
+    <button class="action" id="clearBtn">🗑️ साफ करें</button>
+   </div>
+   <div class="status">PDF के लिए प्रिंट विंडो में “Save as PDF” चुनें।</div>
+  </div>
+ </section>
+ <div class="note"><strong>💡 जरूरी सूचना:</strong> AI द्वारा तैयार सामग्री को उपयोग से पहले जाँचें। सरकारी आदेश, सेवा नियम, तिथियाँ और विभागीय जानकारी संबंधित आधिकारिक स्रोत से सत्यापित करें। किसी छात्र की निजी या संवेदनशील जानकारी यहाँ न लिखें।</div>
+ <div class="section-head"><div><h2>🔗 उपयोगी आधिकारिक वेबसाइटें</h2><p>लिंक खोलकर नवीनतम जानकारी की पुष्टि करें।</p></div></div>
+ <div class="quick-links">
+  <a class="quick" href="https://education.rajasthan.gov.in/" target="_blank" rel="noopener">राजस्थान शिक्षा विभाग ↗</a>
+  <a class="quick" href="https://rajshaladarpan.nic.in/" target="_blank" rel="noopener">शाला दर्पण ↗</a>
+  <a class="quick" href="https://rscertudai.rajasthan.gov.in/" target="_blank" rel="noopener">RSCERT ↗</a>
+  <a class="quick" href="https://www.education.gov.in/" target="_blank" rel="noopener">शिक्षा मंत्रालय ↗</a>
+ </div>
 </main>
-
-<footer>
-<p>© 2026 School Sahayak AI Rajasthan</p>
-<p>शिक्षकों की सहायता के लिए एक डिजिटल प्रयास</p>
-</footer>
-
+<footer>© <span id="year"></span> School Sahayak AI Rajasthan · शिक्षकों की सहायता के लिए एक डिजिटल प्रयास</footer>
 <script>
+"use strict";
 const WORKER_URL = "https://calm-hat-bf75school-sahayak-ai-api.rdhand123.workers.dev";
-
+const tools = [
+ {id:"letter",icon:"📝",name:"पत्र लेखन",desc:"आवेदन एवं आधिकारिक पत्र",title:"पत्र लेखन AI",hint:"किसे पत्र लिखना है, विषय और आवश्यक विवरण लिखें।",guide:"औपचारिक, शुद्ध हिंदी में पत्र तैयार करें। संबोधन, विषय, मुख्य भाग, दिनांक और हस्ताक्षर स्थान शामिल करें।"},
+ {id:"notice",icon:"📢",name:"नोटिस निर्माण",desc:"विद्यालय सूचना एवं आदेश",title:"नोटिस एवं आदेश AI",hint:"सूचना किसके लिए है और क्या बताना है?",guide:"विद्यालय उपयोग के लिए स्पष्ट नोटिस/आदेश बनाएँ। शीर्षक, दिनांक, विषय, निर्देश और जारीकर्ता का स्थान रखें।"},
+ {id:"lesson",icon:"📖",name:"पाठ योजना",desc:"दैनिक एवं साप्ताहिक योजना",title:"पाठ योजना AI",hint:"कक्षा, विषय, पाठ और अवधि बताएं।",guide:"उद्देश्य, पूर्वज्ञान, शिक्षण सामग्री, गतिविधियाँ, शिक्षक-विद्यार्थी क्रिया, मूल्यांकन और गृहकार्य सहित व्यवस्थित पाठ योजना बनाएँ।"},
+ {id:"paper",icon:"📄",name:"प्रश्नपत्र",desc:"विषयवार प्रश्नपत्र",title:"प्रश्नपत्र निर्माता AI",hint:"कक्षा, विषय, कुल अंक, समय और पाठ्यवस्तु लिखें।",guide:"दिए गए कुल अंकों और समय के अनुरूप संतुलित प्रश्नपत्र बनाएँ। प्रश्नों के अंक स्पष्ट लिखें और पाठ्यवस्तु से बाहर के प्रश्न न जोड़ें।"},
+ {id:"answer",icon:"✅",name:"उत्तर कुंजी",desc:"प्रश्नों के उत्तर",title:"उत्तर कुंजी AI",hint:"प्रश्न यहाँ लिखें या पेस्ट करें।",guide:"प्रत्येक प्रश्न का क्रमवार, सही और कक्षा स्तर के अनुरूप उत्तर दें। जहाँ आवश्यक हो अंक-विभाजन भी सुझाएँ।"},
+ {id:"worksheet",icon:"✍️",name:"वर्कशीट",desc:"अभ्यास कार्य एवं गृहकार्य",title:"वर्कशीट निर्माता AI",hint:"कक्षा, विषय, पाठ और प्रश्नों की संख्या लिखें।",guide:"विविध प्रकार के अभ्यास प्रश्न, रिक्त स्थान, मिलान, सही-गलत और छोटे उत्तर तैयार करें। अंत में निर्देश दें।"},
+ {id:"report",icon:"📊",name:"विद्यालय रिपोर्ट",desc:"प्रगति एवं गतिविधि रिपोर्ट",title:"विद्यालय रिपोर्ट AI",hint:"रिपोर्ट की अवधि, गतिविधि और उपलब्धियाँ लिखें।",guide:"औपचारिक विद्यालय रिपोर्ट बनाएँ। उद्देश्य, गतिविधियाँ, उपलब्धियाँ, चुनौतियाँ और आगामी कार्य शामिल करें। तथ्य न गढ़ें।"},
+ {id:"minutes",icon:"📋",name:"बैठक कार्यवाही",desc:"बैठक मिनट्स एवं निर्णय",title:"बैठक कार्यवाही AI",hint:"बैठक का नाम, दिनांक, उपस्थित सदस्य और निर्णय लिखें।",guide:"बैठक की कार्यवाही का व्यवस्थित प्रारूप बनाएँ: अध्यक्षता, उपस्थित सदस्य, एजेंडा, चर्चा, निर्णय और अनुपालन जिम्मेदारी। अनुपलब्ध तथ्य खाली छोड़ें।"},
+ {id:"register",icon:"📚",name:"रजिस्टर प्रारूप",desc:"विद्यालय रिकॉर्ड",title:"विद्यालय रजिस्टर प्रारूप AI",hint:"किस रजिस्टर का प्रारूप चाहिए?",guide:"उपयोगी कॉलम शीर्षकों सहित सरल रजिस्टर प्रारूप दें। अनावश्यक निजी जानकारी न माँगें।"},
+ {id:"application",icon:"📨",name:"सेवा आवेदन",desc:"शिक्षक सेवा संबंधी आवेदन",title:"शिक्षक सेवा आवेदन AI",hint:"आवेदन का उद्देश्य और संबंधित अधिकारी लिखें।",guide:"शिक्षक सेवा संबंधी आवेदन का औपचारिक प्रारूप बनाएँ। नियम/अधिकार का दावा तभी करें जब उपयोगकर्ता ने स्रोत दिया हो; अन्यथा सत्यापन नोट जोड़ें।"},
+ {id:"updates",icon:"📰",name:"शिक्षा जानकारी",desc:"शिक्षा विषयक जानकारी",title:"शिक्षा जानकारी सहायक",hint:"किस शिक्षा विषय पर जानकारी चाहिए?",guide:"विषय को सरल हिंदी में समझाएँ। वर्तमान सरकारी आदेश या तिथि की पुष्टि न हो तो स्पष्ट कहें कि आधिकारिक स्रोत से जाँच आवश्यक है। काल्पनिक समाचार या आदेश न बनाएँ।"},
+ {id:"syllabus",icon:"📘",name:"पाठ्यक्रम सहायता",desc:"सिलेबस एवं विषय योजना",title:"पाठ्यक्रम सहायता AI",hint:"कक्षा, विषय, बोर्ड और शैक्षणिक सत्र लिखें।",guide:"दिए गए पाठ्यक्रम/विषय के आधार पर अध्ययन योजना या इकाईवार रूपरेखा बनाएँ। आधिकारिक सिलेबस उपलब्ध न हो तो इसे प्रारूप बताएं, आधिकारिक पाठ्यक्रम नहीं।"},
+ {id:"calculator",icon:"🧮",name:"शिक्षा कैलकुलेटर",desc:"अंक एवं प्रतिशत",title:"शिक्षा कैलकुलेटर",hint:"प्राप्तांक और पूर्णांक लिखें। उदाहरण: 78, 80; 65, 70; 90, 100",guide:"दिए गए अंकों का कुल प्राप्तांक, कुल पूर्णांक और प्रतिशत गणना सहित दिखाएँ। यदि इनपुट अस्पष्ट हो तो स्पष्टीकरण माँगें।"},
+ {id:"timetable",icon:"🗓️",name:"समय सारणी",desc:"कक्षा एवं शिक्षक टाइमटेबल",title:"समय सारणी निर्माता",hint:"कक्षाएँ, विषय, शिक्षक, अवधि और समय लिखें।",guide:"साफ तालिका में समय सारणी बनाएँ। दिए गए समय/शिक्षक/विषयों का सम्मान करें और टकराव हो तो बताएं; जानकारी स्वयं न गढ़ें।"},
+ {id:"activities",icon:"🎨",name:"छात्र गतिविधियाँ",desc:"खेल एवं रचनात्मक कार्य",title:"छात्र गतिविधि सहायक",hint:"कक्षा, विषय, समय और गतिविधि का उद्देश्य लिखें।",guide:"कम लागत, समावेशी और सुरक्षित कक्षा गतिविधियाँ सुझाएँ। सामग्री, प्रक्रिया, समय और सीखने का उद्देश्य दें।"}
+];
 let current = "letter";
-
-const toolInfo = {
-letter:["पत्र लेखन AI","आवेदन, आधिकारिक पत्र और अन्य पत्र तैयार करें।"],
-notice:["नोटिस निर्माण AI","विद्यालय के लिए सूचना एवं नोटिस तैयार करें।"],
-lesson:["पाठ योजना AI","कक्षा और विषय के अनुसार पाठ योजना बनाएँ।"],
-paper:["प्रश्नपत्र निर्माण AI","अंक और कठिनाई स्तर के अनुसार प्रश्नपत्र बनाएँ।"],
-answer:["उत्तर कुंजी AI","प्रश्नों की उत्तर कुंजी तैयार करें।"],
-worksheet:["वर्कशीट AI","अभ्यास प्रश्न और गृहकार्य तैयार करें।"],
-report:["विद्यालय रिपोर्ट AI","विद्यालय की गतिविधि एवं प्रगति रिपोर्ट बनाएँ।"],
-minutes:["बैठक कार्यवाही AI","बैठक की कार्यवाही और निर्णय लिखें।"],
-register:["रजिस्टर प्रारूप AI","विद्यालय के लिए उपयोगी रजिस्टर प्रारूप बनाएँ।"],
-application:["सेवा आवेदन AI","शिक्षक सेवा संबंधी आवेदन का प्रारूप बनाएँ।"],
-updates:["शिक्षा जानकारी AI","शिक्षा संबंधी विषयों की जानकारी समझाएँ।"],
-syllabus:["पाठ्यक्रम सहायता AI","विषयवार पाठ्यक्रम और अध्ययन योजना बनाएँ।"],
-calculator:["शिक्षा कैलकुलेटर AI","अंक, प्रतिशत और गणना में सहायता करें।"],
-timetable:["समय सारणी AI","कक्षा और शिक्षकों की समय सारणी बनाएँ।"],
-activities:["छात्र गतिविधियाँ AI","छात्रों के लिए रोचक गतिविधियाँ सुझाएँ।"]
-};
-
-function chooseTool(name, element) {
-current = name;
-
-document.querySelectorAll(".tool").forEach(t => t.classList.remove("active"));
-element.classList.add("active");
-
-document.getElementById("toolTitle").textContent = "✨ " + toolInfo[name][0];
-document.getElementById("toolDescription").textContent = toolInfo[name][1];
-document.getElementById("result").textContent = "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।";
-document.getElementById("status").textContent = "अपनी जानकारी भरें और AI से तैयार करें।";
-
-document.getElementById("work").scrollIntoView({behavior:"smooth"});
+let lastOutput = "";
+const $ = id => document.getElementById(id);
+function renderTools(filter=""){
+ const grid=$("tools"); grid.innerHTML="";
+ const filtered=tools.filter(t=>(t.name+" "+t.desc+" "+t.title).toLowerCase().includes(filter.toLowerCase().trim()));
+ $("toolCount").textContent=filtered.length+" / 15 टूल दिख रहे हैं";
+ if(!filtered.length){grid.innerHTML='<div class="empty">कोई टूल नहीं मिला। दूसरा शब्द खोजें।</div>';return;}
+ filtered.forEach((t,i)=>{
+  const b=document.createElement("button"); b.type="button"; b.className="tool"+(t.id===current?" active":"");
+  b.innerHTML='<div class="tool-top"><span class="emoji">'+t.icon+'</span><span class="tool-num">'+String(tools.indexOf(t)+1).padStart(2,"0")+'</span></div><strong>'+t.name+'</strong><small>'+t.desc+'</small>';
+  b.addEventListener("click",()=>selectTool(t.id)); grid.appendChild(b);
+ });
 }
-
-function searchTools() {
-let value = document.getElementById("search").value.toLowerCase();
-
-document.querySelectorAll(".tool").forEach(tool => {
-tool.style.display = tool.innerText.toLowerCase().includes(value) ? "" : "none";
-});
+function selectTool(id){
+ current=id; const t=tools.find(x=>x.id===id); if(!t)return;
+ $("toolTitle").textContent=t.icon+" "+t.title; $("toolDescription").textContent=t.hint;
+ $("details").placeholder=t.hint; $("result").textContent="आपकी तैयार सामग्री यहाँ दिखाई देगी।"; lastOutput="";
+ $("status").textContent="टूल चुना गया। आवश्यक जानकारी भरें।";
+ renderTools($("search").value); if(window.innerWidth<760)$("workspace").scrollIntoView({behavior:"smooth",block:"start"});
 }
-
-async function makeOutput() {
-const details = document.getElementById("details").value.trim();
-const subject = document.getElementById("subject").value.trim();
-const className = document.getElementById("className").value.trim();
-
-if (!details && !subject) {
-alert("कृपया अपनी आवश्यकता या विषय लिखें।");
-return;
+async function makeOutput(){
+ const t=tools.find(x=>x.id===current), details=$("details").value.trim(), subject=$("subject").value.trim(), cls=$("className").value.trim();
+ if(!details&&!subject){$("status").textContent="कृपया विषय या अपनी आवश्यकता लिखें।";$("details").focus();return;}
+ const btn=$("generateBtn");btn.disabled=true;btn.textContent="⏳ सामग्री तैयार हो रही है...";
+ $("status").textContent="AI से संपर्क किया जा रहा है...";$("result").textContent="कृपया प्रतीक्षा करें...";
+ const prompt=`आप राजस्थान के विद्यालयों के शिक्षकों के लिए अनुभवी शैक्षिक सहायक हैं। सरल, शुद्ध और व्यावहारिक हिंदी में उत्तर दें।
+चुना गया टूल: ${t.title}
+विशेष निर्देश: ${t.guide}
+कक्षा/स्तर: ${cls||"नहीं बताया"}
+विषय/शीर्षक: ${subject||"नहीं बताया"}
+उपयोगकर्ता की आवश्यकता: ${details||subject}
+आज की तारीख: ${new Date().toLocaleDateString("hi-IN")}
+नियम:
+1. सामग्री स्पष्ट शीर्षकों, क्रमांक और जरूरत के अनुसार तालिका में दें।
+2. विद्यालय में सीधे संपादित/उपयोग योग्य प्रारूप रखें।
+3. सरकारी नियम, आदेश, तिथियाँ, आँकड़े या आधिकारिक तथ्य मनगढ़ंत न बनाएँ।
+4. जहाँ पुष्टि आवश्यक हो, साफ लिखें कि संबंधित आधिकारिक स्रोत से सत्यापित करें।
+5. उपयोगकर्ता द्वारा न दी गई व्यक्तिगत जानकारी के लिए खाली स्थान/रेखा रखें।
+6. उत्तर अनावश्यक भूमिका के बिना सीधे उपयोगी सामग्री से शुरू करें।`;
+ try{
+  const response=await fetch(WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt})});
+  let data={};try{data=await response.json()}catch(e){throw new Error("सर्वर से सही उत्तर नहीं मिला।")}
+  if(!response.ok)throw new Error(data.error||data.message||("सर्वर त्रुटि: "+response.status));
+  if(!data.text)throw new Error("AI से खाली उत्तर प्राप्त हुआ।");
+  lastOutput=data.text;$("result").textContent=lastOutput;$("status").textContent="✅ सामग्री तैयार है। उपयोग से पहले जाँच लें।";
+ }catch(err){lastOutput="";$("result").textContent="उत्तर तैयार नहीं हो पाया।\n\nसमस्या: "+err.message+"\n\nइंटरनेट कनेक्शन जाँचें। यदि समस्या बनी रहे तो कुछ देर बाद पुनः प्रयास करें।";$("status").textContent="⚠️ AI सेवा उपलब्ध नहीं हो पाई।";}
+ finally{btn.disabled=false;btn.textContent="✨ AI से सामग्री तैयार करें";}
 }
-
-const btn = document.getElementById("generateBtn");
-const result = document.getElementById("result");
-const status = document.getElementById("status");
-
-btn.disabled = true;
-btn.textContent = "⏳ कृपया प्रतीक्षा करें...";
-status.textContent = "AI आपका उत्तर तैयार कर रहा है...";
-result.textContent = "कृपया प्रतीक्षा करें...";
-
-const prompt = `
-आप राजस्थान के विद्यालयों के शिक्षकों के लिए एक अनुभवी शैक्षिक सहायक हैं।
-आपका उत्तर सरल, शुद्ध और उपयोगी हिंदी में होना चाहिए।
-
-चुना गया टूल: ${toolInfo[current][0]}
-कक्षा: ${className || "लागू नहीं"}
-विषय: ${subject || "निर्दिष्ट नहीं"}
-उपयोगकर्ता की आवश्यकता: ${details || subject}
-
-निर्देश:
-1. साफ और व्यवस्थित प्रारूप में उत्तर दें।
-2. आवश्यक होने पर शीर्षक और क्रमांक दें।
-3. विद्यालय में उपयोग योग्य भाषा रखें।
-4. सरकारी नियम, आदेश या तिथियाँ मनगढ़ंत न लिखें।
-5. जहाँ जानकारी उपलब्ध नहीं है, वहाँ स्पष्ट बताएं।
-`;
-
-try {
-const response = await fetch(WORKER_URL, {
-method: "POST",
-headers: {"Content-Type": "application/json"},
-body: JSON.stringify({prompt: prompt})
-});
-
-const data = await response.json();
-
-if (!response.ok) {
-throw new Error(data.error || data.message || "सर्वर से उत्तर प्राप्त नहीं हुआ।");
+function copyOutput(){
+ if(!lastOutput){alert("पहले AI से सामग्री तैयार करें।");return;}
+ const fallback=()=>{const a=document.createElement("textarea");a.value=lastOutput;document.body.appendChild(a);a.select();try{document.execCommand("copy");alert("सामग्री कॉपी हो गई।")}catch(e){alert("कॉपी नहीं हुआ। टेक्स्ट को चुनकर कॉपी करें।")}a.remove();};
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(lastOutput).then(()=>alert("सामग्री कॉपी हो गई।")).catch(fallback);else fallback();
 }
-
-if (!data.text) {
-throw new Error("AI से खाली उत्तर प्राप्त हुआ।");
+function printOutput(){if(!lastOutput){alert("पहले सामग्री तैयार करें।");return;}window.print();}
+function downloadWord(){
+ if(!lastOutput){alert("पहले सामग्री तैयार करें।");return;}
+ const safe=lastOutput.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\n/g,"<br>");
+ const doc='<!DOCTYPE html><html><head><meta charset="UTF-8"><style>body{font-family:Arial,"Noto Sans Devanagari",Mangal,sans-serif;line-height:1.8;margin:35px;color:#222}h2{color:#174b78}</style></head><body><h2>'+tools.find(t=>t.id===current).title+'</h2>'+safe+'</body></html>';
+ const blob=new Blob(["\ufeff",doc],{type:"application/msword"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download="school-sahayak-"+current+".doc";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
-
-result.textContent = data.text;
-status.textContent = "✅ आपका उत्तर तैयार है। उपयोग से पहले जाँच लें।";
-
-} catch (error) {
-result.textContent = "क्षमा करें! अभी उत्तर तैयार नहीं हो पाया।\n\nसमस्या: " + error.message + "\n\nकृपया इंटरनेट और AI सेवा की उपलब्धता जाँचकर दोबारा प्रयास करें।";
-status.textContent = "⚠️ AI सेवा से संपर्क नहीं हो पाया।";
-} finally {
-btn.disabled = false;
-btn.textContent = "✨ AI से तैयार करें";
-}
-}
-
-function copyOutput() {
-const text = document.getElementById("result").innerText;
-
-if (!text || text === "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।") {
-alert("पहले AI से उत्तर तैयार करें।");
-return;
-}
-
-if (navigator.clipboard && window.isSecureContext) {
-navigator.clipboard.writeText(text)
-.then(() => alert("उत्तर कॉपी हो गया!"))
-.catch(() => fallbackCopy(text));
-} else {
-fallbackCopy(text);
-}
-}
-
-function fallbackCopy(text) {
-const area = document.createElement("textarea");
-area.value = text;
-document.body.appendChild(area);
-area.select();
-try {
-document.execCommand("copy");
-alert("उत्तर कॉपी हो गया!");
-} catch (e) {
-alert("कॉपी नहीं हो पाया। कृपया टेक्स्ट को दबाकर कॉपी करें।");
-}
-area.remove();
-}
-
-function clearOutput() {
-document.getElementById("className").value = "";
-document.getElementById("subject").value = "";
-document.getElementById("details").value = "";
-document.getElementById("result").textContent = "आपका तैयार किया गया उत्तर यहाँ दिखाई देगा।";
-document.getElementById("status").textContent = "अपनी जानकारी भरें और AI से तैयार करें।";
-}
+function clearAll(){$("className").value="";$("subject").value="";$("details").value="";$("result").textContent="आपकी तैयार सामग्री यहाँ दिखाई देगी।";$("status").textContent="फॉर्म साफ कर दिया गया है।";lastOutput="";}
+$("search").addEventListener("input",e=>renderTools(e.target.value));
+$("generateBtn").addEventListener("click",makeOutput);$("copyBtn").addEventListener("click",copyOutput);
+$("pdfBtn").addEventListener("click",printOutput);$("wordBtn").addEventListener("click",downloadWord);$("clearBtn").addEventListener("click",clearAll);
+$("year").textContent=new Date().getFullYear();renderTools();
 </script>
-
 </body>
 </html>
