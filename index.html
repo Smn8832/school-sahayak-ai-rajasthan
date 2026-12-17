@@ -73,7 +73,9 @@ header{background:linear-gradient(125deg,#102f59,#1769c2 70%,#3195dc);color:#fff
 @media print{body{background:#fff;color:#000}header,.topline,.hero,.section-head,.tools,.form-area,.result-actions,.info,.tool-guide,.faq,footer,.notice{display:none!important}.container{width:100%;padding:0}.panel{border:0;box-shadow:none;margin:0;padding:0}.result-wrap{border:0;margin:0;padding:0}.result{border:0;background:#fff;padding:0}.print-title{display:block!important}}
 .print-title{display:none}
 a.tool{
-display:block;
+display:flex;
+flex-direction:column;
+gap:3px;
 text-decoration:none;
 color:var(--ink);
 }
