@@ -72,6 +72,21 @@ header{background:linear-gradient(125deg,#102f59,#1769c2 70%,#3195dc);color:#fff
 @media(max-width:620px){.container{padding:10px}.hero,.panel,.info,.tool-guide,.faq{padding:15px;border-radius:15px}.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tool{min-height:108px;padding:11px 9px}.form-grid,.guide-grid{grid-template-columns:1fr}.section-head h2{font-size:18px}.actions button{flex:1 1 42%}}
 @media print{body{background:#fff;color:#000}header,.topline,.hero,.section-head,.tools,.form-area,.result-actions,.info,.tool-guide,.faq,footer,.notice{display:none!important}.container{width:100%;padding:0}.panel{border:0;box-shadow:none;margin:0;padding:0}.result-wrap{border:0;margin:0;padding:0}.result{border:0;background:#fff;padding:0}.print-title{display:block!important}}
 .print-title{display:none}
+a.tool{
+display:block;
+text-decoration:none;
+color:var(--ink);
+}
+
+a.tool:hover{
+border-color:#5c9ee5;
+background:#f0f7ff;
+text-decoration:none;
+}
+
+#work{
+display:none;
+} 
 </style>
 </head>
 <body>
@@ -88,21 +103,97 @@ header{background:linear-gradient(125deg,#102f59,#1769c2 70%,#3195dc);color:#fff
 <div class="section-head"><h2>शिक्षक उपयोगी टूल</h2><span class="count" id="toolCount">15 टूल उपलब्ध</span></div>
 <label for="search">टूल खोजें</label><input class="search" id="search" placeholder="जैसे पाठ योजना, प्रश्नपत्र, वर्कशीट..." aria-label="टूल खोजें" oninput="searchTools()">
 <div class="tools" id="tools">
-<button class="tool active" data-tool="letter" onclick="chooseTool('letter',this)"><span class="emoji">📝</span><strong>01. पत्र लेखन</strong><small>आवेदन एवं आधिकारिक पत्र</small></button>
-<button class="tool" data-tool="notice" onclick="chooseTool('notice',this)"><span class="emoji">📢</span><strong>02. नोटिस निर्माण</strong><small>विद्यालय सूचना एवं आदेश</small></button>
-<button class="tool" data-tool="lesson" onclick="chooseTool('lesson',this)"><span class="emoji">📖</span><strong>03. पाठ योजना</strong><small>दैनिक एवं साप्ताहिक योजना</small></button>
-<button class="tool" data-tool="paper" onclick="chooseTool('paper',this)"><span class="emoji">📄</span><strong>04. प्रश्नपत्र</strong><small>विषयवार प्रश्नपत्र</small></button>
-<button class="tool" data-tool="answer" onclick="chooseTool('answer',this)"><span class="emoji">✅</span><strong>05. उत्तर कुंजी</strong><small>आदर्श उत्तर एवं अंक योजना</small></button>
-<button class="tool" data-tool="worksheet" onclick="chooseTool('worksheet',this)"><span class="emoji">✍️</span><strong>06. वर्कशीट</strong><small>अभ्यास कार्य एवं गृहकार्य</small></button>
-<button class="tool" data-tool="report" onclick="chooseTool('report',this)"><span class="emoji">📊</span><strong>07. विद्यालय रिपोर्ट</strong><small>प्रगति एवं गतिविधि रिपोर्ट</small></button>
-<button class="tool" data-tool="minutes" onclick="chooseTool('minutes',this)"><span class="emoji">📋</span><strong>08. बैठक कार्यवाही</strong><small>बैठक विवरण एवं निर्णय</small></button>
-<button class="tool" data-tool="register" onclick="chooseTool('register',this)"><span class="emoji">📚</span><strong>09. रजिस्टर प्रारूप</strong><small>विद्यालय रिकॉर्ड</small></button>
-<button class="tool" data-tool="application" onclick="chooseTool('application',this)"><span class="emoji">📨</span><strong>10. सेवा आवेदन</strong><small>शिक्षक सेवा संबंधी आवेदन</small></button>
-<button class="tool" data-tool="updates" onclick="chooseTool('updates',this)"><span class="emoji">📰</span><strong>11. शिक्षा जानकारी</strong><small>शिक्षा संबंधी जानकारी</small></button>
-<button class="tool" data-tool="syllabus" onclick="chooseTool('syllabus',this)"><span class="emoji">📘</span><strong>12. पाठ्यक्रम सहायता</strong><small>सिलेबस एवं विषय योजना</small></button>
-<button class="tool" data-tool="calculator" onclick="chooseTool('calculator',this)"><span class="emoji">🧮</span><strong>13. शिक्षा कैलकुलेटर</strong><small>अंक, प्रतिशत एवं गणना</small></button>
-<button class="tool" data-tool="timetable" onclick="chooseTool('timetable',this)"><span class="emoji">🗓️</span><strong>14. समय सारणी</strong><small>कक्षा एवं शिक्षक टाइमटेबल</small></button>
-<button class="tool" data-tool="activities" onclick="chooseTool('activities',this)"><span class="emoji">🎨</span><strong>15. छात्र गतिविधियाँ</strong><small>खेल एवं रचनात्मक कार्य</small></button>
+
+<a class="tool" href="tools/letter.html">
+<span class="emoji">📝</span>
+<strong>01. पत्र लेखन</strong>
+<small>आवेदन एवं आधिकारिक पत्र</small>
+</a>
+
+<a class="tool" href="tools/notice.html">
+<span class="emoji">📢</span>
+<strong>02. नोटिस निर्माण</strong>
+<small>विद्यालय सूचना एवं आदेश</small>
+</a>
+
+<a class="tool" href="tools/lesson.html">
+<span class="emoji">📖</span>
+<strong>03. पाठ योजना</strong>
+<small>दैनिक एवं साप्ताहिक योजना</small>
+</a>
+
+<a class="tool" href="tools/paper.html">
+<span class="emoji">📄</span>
+<strong>04. प्रश्नपत्र</strong>
+<small>विषयवार प्रश्नपत्र</small>
+</a>
+
+<a class="tool" href="tools/answer.html">
+<span class="emoji">✅</span>
+<strong>05. उत्तर कुंजी</strong>
+<small>आदर्श उत्तर एवं अंक योजना</small>
+</a>
+
+<a class="tool" href="tools/worksheet.html">
+<span class="emoji">✍️</span>
+<strong>06. वर्कशीट</strong>
+<small>अभ्यास कार्य एवं गृहकार्य</small>
+</a>
+
+<a class="tool" href="tools/report.html">
+<span class="emoji">📊</span>
+<strong>07. विद्यालय रिपोर्ट</strong>
+<small>प्रगति एवं गतिविधि रिपोर्ट</small>
+</a>
+
+<a class="tool" href="tools/minutes.html">
+<span class="emoji">📋</span>
+<strong>08. बैठक कार्यवाही</strong>
+<small>बैठक विवरण एवं निर्णय</small>
+</a>
+
+<a class="tool" href="tools/register.html">
+<span class="emoji">📚</span>
+<strong>09. रजिस्टर प्रारूप</strong>
+<small>विद्यालय रिकॉर्ड</small>
+</a>
+
+<a class="tool" href="tools/application.html">
+<span class="emoji">📨</span>
+<strong>10. सेवा आवेदन</strong>
+<small>शिक्षक सेवा संबंधी आवेदन</small>
+</a>
+
+<a class="tool" href="tools/updates.html">
+<span class="emoji">📰</span>
+<strong>11. शिक्षा जानकारी</strong>
+<small>शिक्षा संबंधी जानकारी</small>
+</a>
+
+<a class="tool" href="tools/syllabus.html">
+<span class="emoji">📘</span>
+<strong>12. पाठ्यक्रम सहायता</strong>
+<small>सिलेबस एवं विषय योजना</small>
+</a>
+
+<a class="tool" href="tools/calculator.html">
+<span class="emoji">🧮</span>
+<strong>13. शिक्षा कैलकुलेटर</strong>
+<small>अंक, प्रतिशत एवं गणना</small>
+</a>
+
+<a class="tool" href="tools/timetable.html">
+<span class="emoji">🗓️</span>
+<strong>14. समय सारणी</strong>
+<small>कक्षा एवं शिक्षक टाइमटेबल</small>
+</a>
+
+<a class="tool" href="tools/activities.html">
+<span class="emoji">🎨</span>
+<strong>15. छात्र गतिविधियाँ</strong>
+<small>खेल एवं रचनात्मक कार्य</small>
+</a>
+
 </div>
 
 <section class="panel" id="work">
