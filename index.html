@@ -295,7 +295,7 @@ async function makeOutput(){
   if(!response.ok)throw new Error(data.error||data.message||"सर्वर से उत्तर प्राप्त नहीं हुआ।");
   if(!data.text||!String(data.text).trim())throw new Error("AI से खाली उत्तर प्राप्त हुआ।");
   result.textContent=data.text;status.textContent="✅ सामग्री तैयार है। उपयोग से पहले तथ्यों की जाँच करें।";status.classList.add("ok");
-  document.getElementById("printTitle").textContent=toolInfo[current].title+" | School Sahayak AI Rajasthan";
+  document.getElementById("printTitle").textContent=toolInfo[current].title+" | School Sahayak AI";
  }catch(error){result.textContent="क्षमा करें! अभी सामग्री तैयार नहीं हो पाई।\n\nसमस्या: "+error.message+"\n\nइंटरनेट कनेक्शन और AI सेवा की उपलब्धता जाँचकर पुनः प्रयास करें।";status.textContent="⚠️ AI सेवा से संपर्क नहीं हो पाया।";status.classList.remove("ok");}
  finally{btn.disabled=false;btn.textContent="✨ AI से सामग्री तैयार करें";}
 }
