@@ -1,325 +1,244 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#123b70">
-<title>School Sahayak AI | शिक्षकों के लिए निःशुल्क AI टूल</title>
-<meta name="description" content="School Sahayak AI शिक्षकों के लिए हिंदी में पाठ योजना, प्रश्नपत्र, उत्तर कुंजी, वर्कशीट, नोटिस, आवेदन और विद्यालय रिपोर्ट बनाने के निःशुल्क AI टूल प्रदान करता है।">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<title>School Sahayak AI | शिक्षकों के लिए 15 उपयोगी AI टूल</title>
+<meta name="description" content="School Sahayak AI शिक्षकों और स्कूल कर्मचारियों के लिए पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, उत्तर कुंजी, वर्कशीट, रिपोर्ट और अन्य विद्यालयी प्रारूप तैयार करने में सहायता करता है।">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://smn8832.github.io/school-sahayak-ai-rajasthan/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hi_IN">
-<meta property="og:title" content="School Sahayak AI | शिक्षक सहायता पोर्टल">
-<meta property="og:description" content="शिक्षकों के लिए हिंदी में 15 उपयोगी शैक्षिक और विद्यालयी AI टूल।">
+<meta property="og:title" content="School Sahayak AI | शिक्षक सहायता टूल">
+<meta property="og:description" content="शिक्षकों और स्कूल कर्मचारियों के लिए 15 उपयोगी शैक्षिक एवं विद्यालयी टूल।">
 <meta property="og:url" content="https://smn8832.github.io/school-sahayak-ai-rajasthan/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="School Sahayak AI">
-<meta name="twitter:description" content="शिक्षकों के लिए हिंदी में 15 उपयोगी शैक्षिक AI टूल।">
+<meta name="twitter:description" content="शिक्षकों और स्कूल कर्मचारियों के लिए 15 उपयोगी डिजिटल टूल।">
+<link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":"WebSite",
-      "@id":"https://smn8832.github.io/school-sahayak-ai-rajasthan/#website",
-      "url":"https://smn8832.github.io/school-sahayak-ai-rajasthan/",
-      "name":"School Sahayak AI",
-    "description":"शिक्षकों के लिए हिंदी में शैक्षिक और विद्यालयी सहायता टूल।",
-      "inLanguage":"hi-IN"
+      "@type": "WebSite",
+      "@id": "https://smn8832.github.io/school-sahayak-ai-rajasthan/#website",
+      "url": "https://smn8832.github.io/school-sahayak-ai-rajasthan/",
+      "name": "School Sahayak AI",
+      "description": "शिक्षकों और स्कूल कर्मचारियों के लिए हिंदी में विद्यालयी सहायता टूल।",
+      "inLanguage": "hi-IN"
     },
     {
-      "@type":"WebApplication",
-      "@id":"https://smn8832.github.io/school-sahayak-ai-rajasthan/#app",
-      "name":"School Sahayak AI",
-      "url":"https://smn8832.github.io/school-sahayak-ai-rajasthan/",
-      "applicationCategory":"EducationalApplication",
-      "operatingSystem":"Any",
-      "inLanguage":"hi-IN",
-      "isAccessibleForFree":true,
-      "description":"शिक्षकों के लिए पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, वर्कशीट, रिपोर्ट और अन्य विद्यालयी प्रारूप तैयार करने वाला वेब टूल।"
+      "@type": "WebApplication",
+      "@id": "https://smn8832.github.io/school-sahayak-ai-rajasthan/#app",
+      "name": "School Sahayak AI",
+      "url": "https://smn8832.github.io/school-sahayak-ai-rajasthan/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "hi-IN",
+      "isAccessibleForFree": true,
+      "description": "पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, वर्कशीट, रिपोर्ट और अन्य विद्यालयी प्रारूप तैयार करने में सहायता देने वाला वेब टूल।"
     },
     {
-      "@type":"FAQPage",
-      "@id":"https://smn8832.github.io/school-sahayak-ai-rajasthan/#faq",
-      "mainEntity":[
-        {"@type":"Question","name":"School Sahayak AI किसके लिए है?","acceptedAnswer":{"@type":"Answer","text":"यह भारत के शिक्षकों और विद्यालयी कार्यों में सहायता के लिए बनाया गया हिंदी वेब टूल है।"}},
-        {"@type":"Question","name":"क्या इससे पाठ योजना और प्रश्नपत्र बनाए जा सकते हैं?","acceptedAnswer":{"@type":"Answer","text":"हाँ। इसमें पाठ योजना, प्रश्नपत्र, उत्तर कुंजी, वर्कशीट और अन्य शैक्षिक प्रारूप तैयार करने के टूल हैं। तैयार सामग्री को उपयोग से पहले शिक्षक जाँचें।"}},
-        {"@type":"Question","name":"क्या यह सरकारी पोर्टल है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। यह स्वतंत्र डिजिटल सहायता प्रयास है। यह भारत सरकार या शिक्षा विभाग का आधिकारिक पोर्टल नहीं है।"}}
+      "@type": "FAQPage",
+      "@id": "https://smn8832.github.io/school-sahayak-ai-rajasthan/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "School Sahayak AI किसके लिए है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह शिक्षकों और स्कूल कर्मचारियों के दैनिक शैक्षिक एवं विद्यालयी कार्यों में सहायता के लिए बनाया गया स्वतंत्र डिजिटल टूल है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "इस वेबसाइट पर कौन-कौन से टूल हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यहाँ पत्र लेखन, नोटिस, पाठ योजना, प्रश्नपत्र, उत्तर कुंजी, वर्कशीट, रिपोर्ट, बैठक कार्यवाही, रजिस्टर, सेवा आवेदन, शिक्षा जानकारी, पाठ्यक्रम सहायता, कैलकुलेटर, समय सारणी और छात्र गतिविधियों के टूल हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या यह सरकारी पोर्टल है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। यह स्वतंत्र डिजिटल सहायता प्रयास है और किसी सरकार या शिक्षा विभाग का आधिकारिक पोर्टल नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या AI से बनी सामग्री सीधे इस्तेमाल करनी चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं। शिक्षक सामग्री, गणना, पाठ्यक्रम और सरकारी जानकारी को उपयोग से पहले जाँचें तथा आधिकारिक नियमों की पुष्टि करें।"
+          }
+        }
       ]
     }
   ]
 }
 </script>
 <style>
-:root{--navy:#123b70;--blue:#1769c2;--sky:#eaf3ff;--ink:#172b45;--muted:#607086;--line:#dce6f2;--bg:#f3f7fc;--white:#fff;--green:#13845b;--shadow:0 8px 28px rgba(24,57,96,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;line-height:1.65}
-a{color:#155ba7}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
-.skip{position:absolute;left:-9999px;top:8px;background:#fff;padding:10px;z-index:10}.skip:focus{left:8px}
-header{background:linear-gradient(125deg,#102f59,#1769c2 70%,#3195dc);color:#fff;padding:30px 16px 26px;text-align:center}header .logo{font-size:34px}header h1{font-size:clamp(23px,4vw,34px);line-height:1.25;margin:5px 0}header p{margin:7px 0 0;color:#e8f2ff}
-.topline{background:#fff;text-align:center;padding:9px 12px;color:#174b84;font-size:13px;border-bottom:1px solid var(--line)}
-.container{width:min(1120px,100%);margin:auto;padding:16px}.hero,.panel,.info,.tool-guide,.faq{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:var(--shadow)}
-.hero h2,.panel h2,.info h2,.tool-guide h2,.faq h2{margin:0;color:var(--navy);font-size:22px}.hero p{margin:7px 0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chip{background:var(--sky);color:#174b84;border-radius:30px;padding:5px 10px;font-size:12px;font-weight:650}
-.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 2px 12px}.section-head h2{font-size:20px;margin:0;color:var(--navy)}.count{font-size:12px;color:var(--muted)}
-.search{width:100%;padding:14px 15px;border:1px solid #cbd8e8;border-radius:12px;font:inherit;background:#fff}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px}.tool{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px 10px;text-align:left;cursor:pointer;min-height:116px;display:flex;flex-direction:column;gap:3px;color:var(--ink)}.tool:hover,.tool.active{border-color:#5c9ee5;background:#f0f7ff}.tool .emoji{font-size:25px}.tool strong{font-size:14px}.tool small{font-size:11px;color:var(--muted);line-height:1.4}
-.panel{scroll-margin-top:12px}.desc{margin:4px 0 14px;color:var(--muted);font-size:14px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}label{display:block;font-weight:650;font-size:14px;margin:12px 0 6px}input,textarea{width:100%;border:1px solid #cbd8e8;border-radius:10px;padding:12px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}textarea{min-height:145px;resize:vertical}.hint{font-size:12px;color:var(--muted);margin:5px 0}
-.primary,.secondary,.danger{border:0;border-radius:10px;padding:11px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.primary{background:var(--blue);color:white;width:100%;margin-top:16px}.secondary{background:#eaf2fc;color:#174b84}.danger{background:#fff0f0;color:#a12b2b}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.actions button{flex:1 1 125px}.primary:disabled{opacity:.6;cursor:wait}
-.status{font-size:13px;color:var(--muted);margin:10px 0}.status.ok{color:var(--green)}.result-wrap{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}.result{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;background:#f8fafd;border:1px solid var(--line);border-radius:12px;padding:16px;min-height:100px;font-size:14px}.result.empty{color:#7a899b}
-.notice{background:#fff9e9;border:1px solid #f0dfad;border-radius:12px;padding:12px 14px;font-size:13px;color:#72561b}
-.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.guide-item{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}.guide-item h3{margin:0 0 5px;color:var(--navy);font-size:16px}.guide-item p{margin:0;color:#52647a;font-size:14px}.faq details{border-top:1px solid var(--line);padding:12px 0}.faq summary{font-weight:700;color:var(--navy);cursor:pointer}.faq details p{margin:8px 0 0;color:#52647a}
-.links{display:flex;flex-wrap:wrap;gap:12px}.links a{font-size:13px}footer{text-align:center;padding:22px 12px;color:#718096;font-size:12px}
-@media(max-width:620px){.container{padding:10px}.hero,.panel,.info,.tool-guide,.faq{padding:15px;border-radius:15px}.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tool{min-height:108px;padding:11px 9px}.form-grid,.guide-grid{grid-template-columns:1fr}.section-head h2{font-size:18px}.actions button{flex:1 1 42%}}
-@media print{body{background:#fff;color:#000}header,.topline,.hero,.section-head,.tools,.form-area,.result-actions,.info,.tool-guide,.faq,footer,.notice{display:none!important}.container{width:100%;padding:0}.panel{border:0;box-shadow:none;margin:0;padding:0}.result-wrap{border:0;margin:0;padding:0}.result{border:0;background:#fff;padding:0}.print-title{display:block!important}}
-.print-title{display:none}
-a.tool{
-display:flex;
-flex-direction:column;
-gap:3px;
-text-decoration:none;
-color:var(--ink);
-}
-
-a.tool:hover{
-border-color:#5c9ee5;
-background:#f0f7ff;
-text-decoration:none;
-}
-
-#work{
-display:none;
-} 
+.skip-link{position:absolute;left:-9999px;top:8px;background:#fff;padding:10px;z-index:20}
+.skip-link:focus{left:8px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tool{text-decoration:none;color:var(--ink)}
+.tool .emoji{display:block;font-size:26px;margin-bottom:5px}
+.tool strong{display:block;color:var(--navy)}
+.tool small{display:block;color:var(--muted)}
+.search-box{width:100%;margin:8px 0 14px}
+.section-title{margin:24px 0 10px;color:var(--navy)}
+.intro-list{padding-left:22px}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
-<header><div class="logo" aria-hidden="true">🎓</div><h1>School Sahayak AI</h1><p>भारत के शिक्षकों का स्मार्ट डिजिटल सहायक</p><p>शिक्षा • तकनीक • सरल समाधान</p></header>
-<div class="topline">📱 मोबाइल फ्रेंडली • ✍️ सरल हिंदी • 📄 PDF / Word • 🔐 बिना लॉगिन</div>
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header>
+  <h1>School Sahayak AI</h1>
+  <p>शिक्षकों और स्कूल कर्मचारियों का स्मार्ट डिजिटल सहायक</p>
+  <p>शिक्षा • तकनीक • सरल समाधान</p>
+</header>
+<div class="topline">📱 मोबाइल फ्रेंडली • ✍️ सरल हिंदी • 📄 PDF / प्रिंट • बिना लॉगिन</div>
 <main class="container" id="main">
-<section class="hero">
-<h2>शिक्षकों के लिए 15 उपयोगी डिजिटल टूल</h2>
-<p>School Sahayak AI एक स्वतंत्र शैक्षिक सहायता वेबसाइट है। इसका उद्देश्य शिक्षकों के दैनिक विद्यालयी कार्यों—जैसे पाठ योजना, प्रश्नपत्र, वर्कशीट, नोटिस और रिपोर्ट का प्रारूप—तैयार करने में मदद देना है। टूल चुनें, जरूरी जानकारी भरें और सामग्री तैयार करें।</p>
-<div class="chips"><span class="chip">15 उपयोगी टूल</span><span class="chip">हिंदी में सामग्री</span><span class="chip">कॉपी व प्रिंट</span><span class="chip">Word डाउनलोड</span><span class="chip">मोबाइल अनुकूल</span></div>
-</section>
+  <section class="hero">
+    <h2>विद्यालय के दैनिक कार्यों के लिए 15 उपयोगी टूल</h2>
+    <p>School Sahayak AI शिक्षकों और स्कूल कर्मचारियों को पत्र, नोटिस, पाठ योजना, प्रश्नपत्र, वर्कशीट, रिपोर्ट और अन्य विद्यालयी प्रारूप तैयार करने में सहायता देता है। अपनी जरूरत के अनुसार टूल चुनें, जानकारी भरें और तैयार सामग्री की जाँच करके उपयोग करें।</p>
+    <div class="chips">
+      <span class="chip">15 उपयोगी टूल</span>
+      <span class="chip">हिंदी में सामग्री</span>
+      <span class="chip">कॉपी व प्रिंट</span>
+      <span class="chip">मोबाइल अनुकूल</span>
+    </div>
+  </section>
 
-<div class="section-head"><h2>शिक्षक उपयोगी टूल</h2><span class="count" id="toolCount">15 टूल उपलब्ध</span></div>
-<label for="search">टूल खोजें</label><input class="search" id="search" placeholder="जैसे पाठ योजना, प्रश्नपत्र, वर्कशीट..." aria-label="टूल खोजें" oninput="searchTools()">
-<div class="tools" id="tools">
+  <section aria-labelledby="tools-heading">
+    <h2 class="section-title" id="tools-heading">शिक्षक उपयोगी टूल</h2>
+    <label for="toolSearch">अपना टूल खोजें</label>
+    <input class="search-box" id="toolSearch" type="search" placeholder="जैसे पत्र, प्रश्नपत्र, पाठ योजना..." autocomplete="off">
+    <div class="tool-grid" id="toolGrid">
+      <a class="tool" href="tools/letter.html">
+        <span class="emoji" aria-hidden="true">📝</span>
+        <strong>01. पत्र लेखन</strong>
+        <small>आवेदन एवं आधिकारिक पत्र</small>
+      </a>
+      <a class="tool" href="tools/notice.html">
+        <span class="emoji" aria-hidden="true">📢</span>
+        <strong>02. नोटिस निर्माण</strong>
+        <small>विद्यालय सूचना एवं नोटिस</small>
+      </a>
+      <a class="tool" href="tools/lesson.html">
+        <span class="emoji" aria-hidden="true">📖</span>
+        <strong>03. पाठ योजना</strong>
+        <small>दैनिक एवं साप्ताहिक पाठ योजना</small>
+      </a>
+      <a class="tool" href="tools/paper.html">
+        <span class="emoji" aria-hidden="true">📄</span>
+        <strong>04. प्रश्नपत्र निर्माण</strong>
+        <small>विषयवार प्रश्नपत्र</small>
+      </a>
+      <a class="tool" href="tools/answer.html">
+        <span class="emoji" aria-hidden="true">✅</span>
+        <strong>05. उत्तर कुंजी</strong>
+        <small>आदर्श उत्तर एवं अंक योजना</small>
+      </a>
+      <a class="tool" href="tools/worksheet.html">
+        <span class="emoji" aria-hidden="true">✍️</span>
+        <strong>06. वर्कशीट</strong>
+        <small>अभ्यास कार्य एवं गृहकार्य</small>
+      </a>
+      <a class="tool" href="tools/report.html">
+        <span class="emoji" aria-hidden="true">📊</span>
+        <strong>07. विद्यालय रिपोर्ट</strong>
+        <small>प्रगति एवं गतिविधि रिपोर्ट</small>
+      </a>
+      <a class="tool" href="tools/minutes.html">
+        <span class="emoji" aria-hidden="true">📋</span>
+        <strong>08. बैठक कार्यवाही</strong>
+        <small>बैठक विवरण एवं निर्णय</small>
+      </a>
+      <a class="tool" href="tools/register.html">
+        <span class="emoji" aria-hidden="true">📚</span>
+        <strong>09. रजिस्टर प्रारूप</strong>
+        <small>विद्यालय रिकॉर्ड</small>
+      </a>
+      <a class="tool" href="tools/application.html">
+        <span class="emoji" aria-hidden="true">📨</span>
+        <strong>10. सेवा आवेदन</strong>
+        <small>शिक्षक सेवा संबंधी आवेदन</small>
+      </a>
+      <a class="tool" href="tools/updates.html">
+        <span class="emoji" aria-hidden="true">📰</span>
+        <strong>11. शिक्षा जानकारी</strong>
+        <small>शिक्षा संबंधी जानकारी</small>
+      </a>
+      <a class="tool" href="tools/syllabus.html">
+        <span class="emoji" aria-hidden="true">📘</span>
+        <strong>12. पाठ्यक्रम सहायता</strong>
+        <small>सिलेबस एवं विषय योजना</small>
+      </a>
+      <a class="tool" href="tools/calculator.html">
+        <span class="emoji" aria-hidden="true">🧮</span>
+        <strong>13. शिक्षा कैलकुलेटर</strong>
+        <small>अंक, प्रतिशत एवं गणना</small>
+      </a>
+      <a class="tool" href="tools/timetable.html">
+        <span class="emoji" aria-hidden="true">🗓️</span>
+        <strong>14. समय सारणी</strong>
+        <small>कक्षा एवं शिक्षक टाइमटेबल</small>
+      </a>
+      <a class="tool" href="tools/activities.html">
+        <span class="emoji" aria-hidden="true">🎨</span>
+        <strong>15. छात्र गतिविधियाँ</strong>
+        <small>खेल एवं रचनात्मक गतिविधियाँ</small>
+      </a>
+    </div>
+    <p id="searchStatus" class="muted" aria-live="polite">15 टूल उपलब्ध हैं।</p>
+  </section>
 
-<a class="tool" href="tools/letter.html">
-<span class="emoji">📝</span>
-<strong>01. पत्र लेखन</strong>
-<small>आवेदन एवं आधिकारिक पत्र</small>
-</a>
+  <section class="info">
+    <h2>इस वेबसाइट का उपयोग कैसे करें?</h2>
+    <ol class="intro-list">
+      <li>अपनी आवश्यकता के अनुसार ऊपर दिया गया टूल खोलें।</li>
+      <li>कक्षा, विषय, राज्य और जरूरी निर्देश भरें।</li>
+      <li>AI से सामग्री तैयार करें और परिणाम ध्यान से जाँचें।</li>
+      <li>जरूरत के अनुसार सामग्री कॉपी या प्रिंट करें।</li>
+    </ol>
+  </section>
 
-<a class="tool" href="tools/notice.html">
-<span class="emoji">📢</span>
-<strong>02. नोटिस निर्माण</strong>
-<small>विद्यालय सूचना एवं आदेश</small>
-</a>
+  <section class="faq" id="faq">
+    <h2>अक्सर पूछे जाने वाले प्रश्न</h2>
+    <details><summary>School Sahayak AI किसके लिए है?</summary><p>यह शिक्षकों और स्कूल कर्मचारियों के दैनिक शैक्षिक एवं विद्यालयी कार्यों में सहायता के लिए बनाया गया स्वतंत्र डिजिटल टूल है।</p></details>
+    <details><summary>इस वेबसाइट पर कौन-कौन से टूल हैं?</summary><p>पत्र लेखन, नोटिस, पाठ योजना, प्रश्नपत्र, उत्तर कुंजी, वर्कशीट, रिपोर्ट, बैठक कार्यवाही, रजिस्टर, सेवा आवेदन, शिक्षा जानकारी, पाठ्यक्रम सहायता, कैलकुलेटर, समय सारणी और छात्र गतिविधियों के टूल उपलब्ध हैं।</p></details>
+    <details><summary>क्या यह सरकारी पोर्टल है?</summary><p>नहीं। यह स्वतंत्र डिजिटल सहायता प्रयास है और किसी सरकार या शिक्षा विभाग का आधिकारिक पोर्टल नहीं है।</p></details>
+    <details><summary>क्या AI से बनी सामग्री सीधे इस्तेमाल करनी चाहिए?</summary><p>नहीं। शिक्षक सामग्री, गणना, पाठ्यक्रम और सरकारी जानकारी को उपयोग से पहले जाँचें तथा आधिकारिक नियमों की पुष्टि करें।</p></details>
+  </section>
 
-<a class="tool" href="tools/lesson.html">
-<span class="emoji">📖</span>
-<strong>03. पाठ योजना</strong>
-<small>दैनिक एवं साप्ताहिक योजना</small>
-</a>
-
-<a class="tool" href="tools/paper.html">
-<span class="emoji">📄</span>
-<strong>04. प्रश्नपत्र</strong>
-<small>विषयवार प्रश्नपत्र</small>
-</a>
-
-<a class="tool" href="tools/answer.html">
-<span class="emoji">✅</span>
-<strong>05. उत्तर कुंजी</strong>
-<small>आदर्श उत्तर एवं अंक योजना</small>
-</a>
-
-<a class="tool" href="tools/worksheet.html">
-<span class="emoji">✍️</span>
-<strong>06. वर्कशीट</strong>
-<small>अभ्यास कार्य एवं गृहकार्य</small>
-</a>
-
-<a class="tool" href="tools/report.html">
-<span class="emoji">📊</span>
-<strong>07. विद्यालय रिपोर्ट</strong>
-<small>प्रगति एवं गतिविधि रिपोर्ट</small>
-</a>
-
-<a class="tool" href="tools/minutes.html">
-<span class="emoji">📋</span>
-<strong>08. बैठक कार्यवाही</strong>
-<small>बैठक विवरण एवं निर्णय</small>
-</a>
-
-<a class="tool" href="tools/register.html">
-<span class="emoji">📚</span>
-<strong>09. रजिस्टर प्रारूप</strong>
-<small>विद्यालय रिकॉर्ड</small>
-</a>
-
-<a class="tool" href="tools/application.html">
-<span class="emoji">📨</span>
-<strong>10. सेवा आवेदन</strong>
-<small>शिक्षक सेवा संबंधी आवेदन</small>
-</a>
-
-<a class="tool" href="tools/updates.html">
-<span class="emoji">📰</span>
-<strong>11. शिक्षा जानकारी</strong>
-<small>शिक्षा संबंधी जानकारी</small>
-</a>
-
-<a class="tool" href="tools/syllabus.html">
-<span class="emoji">📘</span>
-<strong>12. पाठ्यक्रम सहायता</strong>
-<small>सिलेबस एवं विषय योजना</small>
-</a>
-
-<a class="tool" href="tools/calculator.html">
-<span class="emoji">🧮</span>
-<strong>13. शिक्षा कैलकुलेटर</strong>
-<small>अंक, प्रतिशत एवं गणना</small>
-</a>
-
-<a class="tool" href="tools/timetable.html">
-<span class="emoji">🗓️</span>
-<strong>14. समय सारणी</strong>
-<small>कक्षा एवं शिक्षक टाइमटेबल</small>
-</a>
-
-<a class="tool" href="tools/activities.html">
-<span class="emoji">🎨</span>
-<strong>15. छात्र गतिविधियाँ</strong>
-<small>खेल एवं रचनात्मक कार्य</small>
-</a>
-
-</div>
-
-<section class="panel" id="work">
-<h2 id="toolTitle">पत्र लेखन AI</h2><p class="desc" id="toolDescription">विद्यालय एवं शिक्षक उपयोग के लिए पत्र तैयार करें।</p>
-<div class="form-area">
-<div class="form-grid"><div><label for="className">कक्षा / स्तर (यदि लागू हो)</label><input id="className" placeholder="जैसे: कक्षा 5, उच्च प्राथमिक"></div><div><label for="subject">विषय / शीर्षक</label><input id="subject" placeholder="जैसे: हिंदी, संज्ञा, अवकाश आवेदन"></div></div>
-<label for="details">अपनी आवश्यकता / निर्देश विस्तार से लिखें</label><textarea id="details" placeholder="कक्षा, विषय, दिनांक, कुल अंक, कालांश और जरूरी निर्देश लिखें..."></textarea>
-<p class="hint">व्यक्तिगत या संवेदनशील विद्यार्थी जानकारी न लिखें। AI से बनी सामग्री को उपयोग से पहले जाँचें।</p>
-<button class="primary" id="generateBtn" onclick="makeOutput()">✨ AI से सामग्री तैयार करें</button>
-</div>
-<div class="status" id="status" role="status" aria-live="polite">टूल चुनें, जानकारी भरें और AI से सामग्री तैयार करें।</div>
-<div class="result-wrap"><h3>तैयार सामग्री</h3><div class="print-title" id="printTitle">School Sahayak AI</div><div id="result" class="result empty">आपकी तैयार सामग्री यहाँ दिखाई देगी।</div>
-<div class="actions result-actions"><button class="secondary" onclick="copyOutput()">📋 कॉपी करें</button><button class="secondary" onclick="window.print()">📥 PDF / प्रिंट</button><button class="secondary" onclick="downloadWord()">📝 Word डाउनलोड</button><button class="danger" onclick="clearOutput()">🗑️ साफ करें</button></div>
-</div></section>
-
-<section class="tool-guide">
-<h2>इन 15 शिक्षक टूल का उपयोग कैसे करें?</h2>
-<p>नीचे हर टूल का उद्देश्य दिया गया है। बेहतर परिणाम के लिए कक्षा, विषय, समय, वास्तविक आँकड़े और अपनी जरूरत स्पष्ट लिखें।</p>
-<div class="guide-grid">
-<article class="guide-item"><h3>1. पत्र लेखन और सेवा आवेदन</h3><p>अवकाश, अनुमति, सूचना, अनुरोध और शिक्षक सेवा से जुड़े पत्रों के प्रारूप तैयार करें। नाम, पद और तारीख जैसी जानकारी स्वयं जाँचें।</p></article>
-<article class="guide-item"><h3>2. नोटिस निर्माण</h3><p>विद्यालय कार्यक्रम, अभिभावक बैठक, समय-सारणी बदलाव और सामान्य सूचनाओं के लिए स्पष्ट नोटिस का मसौदा बनाएँ।</p></article>
-<article class="guide-item"><h3>3. पाठ योजना</h3><p>कक्षा और विषय के अनुसार उद्देश्य, पूर्वज्ञान, शिक्षण सामग्री, गतिविधियाँ, मूल्यांकन और गृहकार्य सहित पाठ योजना बनाएँ।</p></article>
-<article class="guide-item"><h3>4. प्रश्नपत्र और उत्तर कुंजी</h3><p>निर्धारित पूर्णांक, समय और कठिनाई स्तर के अनुसार प्रश्नपत्र तथा क्रमवार उत्तर और अंक-विभाजन तैयार करें। कुल अंकों का मिलान करें।</p></article>
-<article class="guide-item"><h3>5. वर्कशीट</h3><p>कक्षा-स्तर के अनुरूप रिक्त स्थान, मिलान, बहुविकल्पीय, लघु और विस्तृत उत्तर वाले अभ्यास प्रश्न बनाएँ।</p></article>
-<article class="guide-item"><h3>6. विद्यालय रिपोर्ट और बैठक कार्यवाही</h3><p>मासिक प्रगति, गतिविधि रिपोर्ट, SMC या स्टाफ बैठक के लिए संपादन योग्य प्रारूप तैयार करें। वास्तविक आँकड़े और निर्णय स्वयं भरें।</p></article>
-<article class="guide-item"><h3>7. रजिस्टर और समय सारणी</h3><p>उपस्थिति, रिकॉर्ड, कक्षा-वार और शिक्षक-वार समय सारणी के प्रारूप बनाएँ। अंतिम उपयोग से पहले विद्यालय के समय और नियमों से मिलान करें।</p></article>
-<article class="guide-item"><h3>8. शिक्षा जानकारी और पाठ्यक्रम सहायता</h3><p>शैक्षिक विषयों को सरल भाषा में समझने, इकाई योजना और अध्ययन योजना बनाने में सहायता लें। नवीन सरकारी जानकारी आधिकारिक स्रोत से सत्यापित करें।</p></article>
-<article class="guide-item"><h3>9. शिक्षा कैलकुलेटर और छात्र गतिविधियाँ</h3><p>अंक, प्रतिशत और उपस्थिति की गणना समझें तथा कक्षा के स्तर के अनुसार कम लागत वाली रचनात्मक गतिविधियाँ तैयार करें।</p></article>
-</div>
-</section>
-
-<section class="faq" id="faq">
-<h2>अक्सर पूछे जाने वाले प्रश्न</h2>
-<details><summary>School Sahayak AI किसके लिए है?</summary><p>यह भारत के शिक्षकों और विद्यालयी कार्यों में सहायता के लिए बनाया गया स्वतंत्र हिंदी वेब टूल है।</p></details>
-<details><summary>क्या इससे पाठ योजना, प्रश्नपत्र और वर्कशीट बन सकती हैं?</summary><p>हाँ। उपलब्ध टूल से इनका प्रारूप तैयार किया जा सकता है। शिक्षक अंतिम सामग्री की शुद्धता, पाठ्यक्रम और स्थानीय निर्देशों से जाँच करें।</p></details>
-<details><summary>क्या यह भारत सरकार का आधिकारिक पोर्टल है?</summary><p>नहीं। यह स्वतंत्र डिजिटल सहायता प्रयास है और भारत सरकार या शिक्षा विभाग का आधिकारिक पोर्टल नहीं है।</p></details>
-<details><summary>क्या AI द्वारा बनाई गई सरकारी जानकारी पर सीधे भरोसा करना चाहिए?</summary><p>नहीं। सरकारी आदेश, सेवा नियम, पात्रता, तिथियाँ और योजनाओं की जानकारी संबंधित आधिकारिक विभागीय स्रोत से सत्यापित करें।</p></details>
-<details><summary>क्या विद्यार्थी की निजी जानकारी डालनी चाहिए?</summary><p>नहीं। किसी विद्यार्थी की निजी, पहचान योग्य या संवेदनशील जानकारी इस टूल में न डालें।</p></details>
-</section>
-
-<section class="info"><h2>महत्वपूर्ण सावधानी</h2><p>AI द्वारा तैयार सामग्री प्रारूप और सहायता के लिए है। सरकारी आदेश, सेवा नियम, तिथियाँ, पात्रता, विभागीय जानकारी और पाठ्यक्रम को संबंधित आधिकारिक स्रोत से सत्यापित करें। वास्तविक बैठक निर्णय, उपस्थिति, उपलब्धियाँ और विद्यालय आँकड़े स्वयं भरें। यह वेबसाइट सरकारी पोर्टल नहीं है।</p></section>
-<section class="info"><h2>उपयोगी आधिकारिक शिक्षा वेबसाइटें</h2><div class="links"><a href="https://education.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer">राजस्थान शिक्षा विभाग</a><a href="https://rajshaladarpan.nic.in/" target="_blank" rel="noopener noreferrer">शाला दर्पण</a><a href="https://rscertudai.rajasthan.gov.in/" target="_blank" rel="noopener noreferrer">RSCERT</a><a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer">भारत सरकार शिक्षा मंत्रालय</a></div></section>
+  <section class="info">
+    <h2>महत्वपूर्ण सावधानी</h2>
+    <p>AI द्वारा तैयार सामग्री प्रारूप और सहायता के लिए है। सरकारी आदेश, सेवा नियम, तिथियाँ, पात्रता, विभागीय जानकारी और पाठ्यक्रम को संबंधित आधिकारिक स्रोत से सत्यापित करें। विद्यार्थी की निजी या संवेदनशील जानकारी दर्ज न करें। यह वेबसाइट सरकारी पोर्टल नहीं है।</p>
+  </section>
 </main>
-<footer>© 2026 School Sahayak AI · शिक्षकों की सहायता के लिए एक स्वतंत्र डिजिटल प्रयास</footer>
+<footer>© 2026 School Sahayak AI · शिक्षकों और स्कूल कर्मचारियों की सहायता के लिए स्वतंत्र डिजिटल प्रयास</footer>
 <script>
-const WORKER_URL = "https://calm-hat-bf75school-sahayak-ai-api.rdhand123.workers.dev";
-let current = "letter";
-const toolInfo = {
-letter:{title:"पत्र लेखन AI",desc:"विद्यालय एवं शिक्षक उपयोग के लिए औपचारिक पत्र और आवेदन तैयार करें।",guide:"पत्र का उचित प्रारूप दें: प्रेषक/प्राप्तकर्ता, दिनांक, विषय, संबोधन, मुख्य भाग, विनम्र निवेदन और हस्ताक्षर। अनुपलब्ध जानकारी के लिए खाली स्थान रखें।"},
-notice:{title:"नोटिस निर्माण AI",desc:"विद्यालय सूचना, निर्देश और नोटिस तैयार करें।",guide:"शीर्षक, जारीकर्ता, दिनांक, विषय, सूचना का उद्देश्य, पालन करने वाले व्यक्ति और समय-सीमा दें। अपुष्ट आदेश या तारीख न गढ़ें।"},
-lesson:{title:"पाठ योजना AI",desc:"कक्षा, विषय और अवधि के अनुसार शिक्षण योजना बनाएँ।",guide:"सामान्य विवरण, पूर्वज्ञान, सीखने के प्रतिफल, शिक्षण सामग्री, प्रस्तावना, शिक्षण-अधिगम प्रक्रिया, गतिविधियाँ, मूल्यांकन, उपचारात्मक कार्य और गृहकार्य शामिल करें।"},
-paper:{title:"प्रश्नपत्र निर्माण AI",desc:"अंक-विभाजन और कठिनाई स्तर के अनुसार प्रश्नपत्र बनाएँ।",guide:"विद्यालय/कक्षा/विषय/समय/पूर्णांक, निर्देश, क्रमांकित प्रश्न और अंक-विभाजन दें। कुल अंक पूर्णांक के बराबर रखें और प्रश्न न दोहराएँ।"},
-answer:{title:"उत्तर कुंजी AI",desc:"प्रश्नों के आदर्श उत्तर और अंक-विभाजन तैयार करें।",guide:"हर प्रश्न का क्रमवार उत्तर, व्याख्या और अंक-विभाजन दें। कुल अंक जाँचें और स्वीकार्य वैकल्पिक उत्तर बताएँ।"},
-worksheet:{title:"वर्कशीट AI",desc:"विद्यार्थियों के लिए अभ्यास प्रश्न और गृहकार्य बनाएँ।",guide:"शीर्षक, कक्षा/विषय/प्रकरण, निर्देश, विविध प्रश्न, पर्याप्त उत्तर-स्थान और जरूरत होने पर अंक दें।"},
-report:{title:"विद्यालय रिपोर्ट AI",desc:"विद्यालय की मासिक/वार्षिक प्रगति रिपोर्ट का प्रारूप बनाएँ।",guide:"नामांकन, उपस्थिति, शैक्षणिक प्रगति, गतिविधियाँ, उपलब्धियाँ, चुनौतियाँ और आगामी कार्य शामिल करें। आँकड़े न गढ़ें; रिक्त स्थान दें।"},
-minutes:{title:"बैठक कार्यवाही AI",desc:"SMC/स्टाफ बैठक का कार्यवाही विवरण तैयार करें।",guide:"तारीख, स्थान, अध्यक्ष, उपस्थित सदस्य, एजेंडा, चर्चा, वास्तविक निर्णय, जिम्मेदार व्यक्ति और समय-सीमा दें। बताए बिना निर्णय न गढ़ें।"},
-register:{title:"रजिस्टर प्रारूप AI",desc:"विद्यालय के दैनिक और मासिक रिकॉर्ड के लिए रजिस्टर बनाएँ।",guide:"शीर्षक, क्रमांक, आवश्यक कॉलम, कुल/योग, हस्ताक्षर और निर्देश दें। उपस्थिति प्रतिशत का सूत्र स्पष्ट लिखें।"},
-application:{title:"सेवा आवेदन AI",desc:"शिक्षक सेवा संबंधी आवेदन का प्रारूप तैयार करें।",guide:"नाम, पद, विद्यालय, दिनांक, अवधि, कारण, संलग्नक और हस्ताक्षर के लिए खाली स्थान रखें। सेवा नियमों पर अपुष्ट दावा न करें।"},
-updates:{title:"शिक्षा जानकारी AI",desc:"शिक्षा योजनाओं और नीतियों की सरल भाषा में जानकारी पाएँ।",guide:"विषय को सरल हिंदी में समझाएँ। योजना, पात्रता, राशि, तिथि या नवीन आदेश पर अपुष्ट निश्चित दावा न करें; आधिकारिक पुष्टि की सलाह दें।"},
-syllabus:{title:"पाठ्यक्रम सहायता AI",desc:"विषयवार पाठ्यक्रम, इकाई योजना और अध्ययन योजना बनाएँ।",guide:"इकाई/सप्ताहवार योजना में विषय-वस्तु, सीखने के प्रतिफल, गतिविधि, TLM, मूल्यांकन और गृहकार्य दें।"},
-calculator:{title:"शिक्षा कैलकुलेटर AI",desc:"अंक, प्रतिशत, उपस्थिति और अन्य शैक्षिक गणनाएँ करें।",guide:"सूत्र, दिए गए आँकड़े, गणना और अंतिम उत्तर दें। उपस्थिति प्रतिशत = उपस्थित ÷ कुल × 100। गणना दोबारा जाँचें।"},
-timetable:{title:"समय सारणी AI",desc:"कक्षा और शिक्षक के लिए साप्ताहिक समय सारणी बनाएँ।",guide:"सोमवार से शनिवार तक मांगे गए कालांशों की तालिका दें। मध्यांतर अलग दिखाएँ और विषय-आवृत्ति का कुल मिलान करें।"},
-activities:{title:"छात्र गतिविधियाँ AI",desc:"बच्चों के लिए कम खर्च वाली शिक्षण गतिविधियाँ सुझाएँ।",guide:"हर गतिविधि में नाम, उद्देश्य, सामग्री, समय, चरणबद्ध विधि और मूल्यांकन दें। गतिविधियाँ कक्षा के अनुकूल, समावेशी और सुरक्षित हों।"}
-};
-function chooseTool(name,el){
- current=name;
- document.querySelectorAll(".tool").forEach(t=>t.classList.toggle("active",t===el));
- document.getElementById("toolTitle").textContent=toolInfo[name].title;
- document.getElementById("toolDescription").textContent=toolInfo[name].desc;
- document.getElementById("result").textContent="आपकी तैयार सामग्री यहाँ दिखाई देगी।";
- document.getElementById("result").classList.add("empty");
- document.getElementById("status").textContent="अपनी जानकारी भरें और AI से सामग्री तैयार करें।";
- document.getElementById("status").classList.remove("ok");
- document.getElementById("work").scrollIntoView({behavior:"smooth",block:"start"});
-}
-function searchTools(){
- const q=document.getElementById("search").value.trim().toLocaleLowerCase("hi");
- let shown=0;
- document.querySelectorAll(".tool").forEach(t=>{const yes=t.innerText.toLocaleLowerCase("hi").includes(q);t.style.display=yes?"":"none";if(yes)shown++;});
- document.getElementById("toolCount").textContent=shown+" टूल मिले";
-}
-async function makeOutput(){
- const details=document.getElementById("details").value.trim(),subject=document.getElementById("subject").value.trim(),className=document.getElementById("className").value.trim();
- if(!details&&!subject){alert("कृपया अपनी आवश्यकता या विषय लिखें।");return;}
- const btn=document.getElementById("generateBtn"),result=document.getElementById("result"),status=document.getElementById("status");
- btn.disabled=true;btn.textContent="⏳ कृपया प्रतीक्षा करें...";status.textContent="AI सामग्री तैयार कर रहा है...";status.classList.remove("ok");result.classList.remove("empty");result.textContent="कृपया प्रतीक्षा करें...";
- const prompt=`आप भारत के विद्यालयों के शिक्षकों के लिए अनुभवी शैक्षिक सहायक हैं। सरल, शुद्ध और उपयोगी हिंदी में उत्तर दें।
-चुना गया टूल: ${toolInfo[current].title}
-कक्षा/स्तर: ${className||"निर्दिष्ट नहीं"}
-विषय/शीर्षक: ${subject||"निर्दिष्ट नहीं"}
-उपयोगकर्ता के निर्देश: ${details||subject}
-विशेष निर्देश: ${toolInfo[current].guide}
-सामान्य निर्देश: साफ शीर्षक, क्रमांक और आवश्यक तालिकाओं के साथ पूर्ण उत्तर दें। तथ्यों, सरकारी नियमों, आदेशों, तिथियों, आँकड़ों, बैठक निर्णयों या उपलब्धियों को मनगढ़ंत न लिखें। जानकारी न हो तो रिक्त स्थान या सत्यापन नोट दें। गणना और कुल अंकों का मिलान जाँचें। उत्तर सीधे कॉपी और प्रिंट करने योग्य रखें।`;
- try{
-  const response=await fetch(WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt})});
-  let data;try{data=await response.json();}catch(e){throw new Error("सर्वर से सही JSON उत्तर नहीं मिला।");}
-  if(!response.ok)throw new Error(data.error||data.message||"सर्वर से उत्तर प्राप्त नहीं हुआ।");
-  if(!data.text||!String(data.text).trim())throw new Error("AI से खाली उत्तर प्राप्त हुआ।");
-  result.textContent=data.text;status.textContent="✅ सामग्री तैयार है। उपयोग से पहले तथ्यों की जाँच करें।";status.classList.add("ok");
-  document.getElementById("printTitle").textContent=toolInfo[current].title+" | School Sahayak AI";
- }catch(error){result.textContent="क्षमा करें! अभी सामग्री तैयार नहीं हो पाई।\n\nसमस्या: "+error.message+"\n\nइंटरनेट कनेक्शन और AI सेवा की उपलब्धता जाँचकर पुनः प्रयास करें।";status.textContent="⚠️ AI सेवा से संपर्क नहीं हो पाया।";status.classList.remove("ok");}
- finally{btn.disabled=false;btn.textContent="✨ AI से सामग्री तैयार करें";}
-}
-function copyOutput(){
- const value=document.getElementById("result").innerText;
- if(!value||document.getElementById("result").classList.contains("empty")){alert("पहले सामग्री तैयार करें।");return;}
- if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(value).then(()=>alert("सामग्री कॉपी हो गई!")).catch(()=>fallbackCopy(value));}else fallbackCopy(value);
-}
-function fallbackCopy(value){
- const area=document.createElement("textarea");area.value=value;area.style.position="fixed";area.style.opacity="0";document.body.appendChild(area);area.select();
- try{document.execCommand("copy");alert("सामग्री कॉपी हो गई!");}catch(e){alert("कॉपी नहीं हो पाया। टेक्स्ट को दबाकर कॉपी करें।");}area.remove();
-}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function downloadWord(){
- const result=document.getElementById("result");if(result.classList.contains("empty")){alert("पहले सामग्री तैयार करें।");return;}
- const title=toolInfo[current].title,content=result.innerText;
- const doc=`<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><title>${escapeHtml(title)}</title><style>body{font-family:Arial,'Noto Sans Devanagari',sans-serif;line-height:1.7;color:#222}pre{white-space:pre-wrap;font-family:inherit;font-size:12pt}</style></head><body><h2>${escapeHtml(title)}</h2><p>School Sahayak AI</p><hr><pre>${escapeHtml(content)}</pre></body></html>`;
- const blob=new Blob(["\ufeff",doc],{type:"application/msword"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="School-Sahayak-"+current+".doc";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
-}
-function clearOutput(){
- document.getElementById("className").value="";document.getElementById("subject").value="";document.getElementById("details").value="";
- document.getElementById("result").textContent="आपकी तैयार सामग्री यहाँ दिखाई देगी।";document.getElementById("result").classList.add("empty");
- document.getElementById("status").textContent="अपनी जानकारी भरें और AI से सामग्री तैयार करें।";document.getElementById("status").classList.remove("ok");
-}
+(() => {
+  const input = document.getElementById('toolSearch');
+  const cards = Array.from(document.querySelectorAll('#toolGrid .tool'));
+  const status = document.getElementById('searchStatus');
+  input.addEventListener('input', () => {
+    const query = input.value.trim().toLocaleLowerCase('hi');
+    let visible = 0;
+    cards.forEach(card => {
+      const match = card.textContent.toLocaleLowerCase('hi').includes(query);
+      card.hidden = !match;
+      if (match) visible++;
+    });
+    status.textContent = visible + ' टूल मिले।';
+  });
+})();
 </script>
 </body>
 </html>
+
