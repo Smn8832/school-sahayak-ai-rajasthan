@@ -1,1 +1,1 @@
-# school-sahayak-ai-rajasthan
+# School Sahayak AI
